@@ -1,0 +1,17 @@
+﻿@page
+@model soft20181_starter.Pages.MyAccountModel
+@{
+    ViewData["Title"] = "My Account";
+}
+
+<section class="my-account">
+    <div class="container">
+        <h1>My Account Dashboard</h1>
+        <p>Welcome, @User.Identity.Name!</p>
+        <ul>
+            <li><a asp-page="/MyTickets">My Tickets</a></li>
+            <li><a asp-page="/Ticket">Download Ticket</a></li>
+            <li><a asp-page="/Identity/Account/Manage/Index">Manage Profile</a></li>
+        </ul>
+    </div>
+</section>

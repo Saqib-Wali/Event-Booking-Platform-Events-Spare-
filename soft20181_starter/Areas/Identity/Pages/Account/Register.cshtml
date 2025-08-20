@@ -1,0 +1,67 @@
+﻿@page
+@model soft20181_starter.Areas.Identity.Pages.Account.RegisterModel
+@{
+    ViewData["Title"] = "Register";
+}
+
+<section class="register-card card">
+    <div class="card-body">
+        <h3 class="text-center mb-4">@ViewData["Title"]</h3>
+
+        <form id="registerForm" asp-route-returnUrl="@Model.ReturnUrl" method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger mb-3" role="alert"></div>
+
+            <div class="form-floating mb-3 position-relative">
+                <input asp-for="Input.FirstName" class="form-control" placeholder="First Name" />
+                <label asp-for="Input.FirstName">
+                    <i class="fas fa-user me-1"></i> First Name
+                </label>
+                <span asp-validation-for="Input.FirstName" class="text-danger"></span>
+            </div>
+
+            <div class="form-floating mb-3 position-relative">
+                <input asp-for="Input.LastName" class="form-control" placeholder="Last Name" />
+                <label asp-for="Input.LastName">
+                    <i class="fas fa-user-tie me-1"></i> Last Name
+                </label>
+                <span asp-validation-for="Input.LastName" class="text-danger"></span>
+            </div>
+
+            <div class="form-floating mb-3 position-relative">
+                <input asp-for="Input.Email" type="email" class="form-control" autocomplete="username" placeholder="Email" />
+                <label asp-for="Input.Email">
+                    <i class="fas fa-envelope me-1"></i> Email address
+                </label>
+                <span asp-validation-for="Input.Email" class="text-danger"></span>
+            </div>
+
+            <div class="form-floating mb-3 position-relative">
+                <input asp-for="Input.Password" type="password" class="form-control" autocomplete="new-password" placeholder="Password" />
+                <label asp-for="Input.Password">
+                    <i class="fas fa-lock me-1"></i> Password
+                </label>
+                <span asp-validation-for="Input.Password" class="text-danger"></span>
+            </div>
+
+            <div class="form-floating mb-4 position-relative">
+                <input asp-for="Input.ConfirmPassword" type="password" class="form-control" autocomplete="new-password" placeholder="Confirm Password" />
+                <label asp-for="Input.ConfirmPassword">
+                    <i class="fas fa-lock me-1"></i> Confirm Password
+                </label>
+                <span asp-validation-for="Input.ConfirmPassword" class="text-danger"></span>
+            </div>
+
+            <button type="submit" class="btn-login w-100 mb-3">Register</button>
+
+            <div class="text-center small mb-0">
+                Already have an account?
+                <a asp-page="./Login" asp-route-returnUrl="@Model.ReturnUrl">Log in</a>
+            </div>
+        </form>
+
+    </div>
+</section>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

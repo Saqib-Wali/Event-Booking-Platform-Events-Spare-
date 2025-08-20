@@ -1,0 +1,134 @@
+﻿@page
+@model soft20181_starter.Pages.ContactModel
+@{
+    ViewData["Title"] = "Contact Us";
+}
+
+<section class="contact-landing-banner">
+    <h2>Contact Us</h2>
+</section>
+
+<section class="contact-page">
+    <div class="contact-info">
+        <h2>Get in Touch</h2>
+        <p>
+            <img src="~/Icons/phone-solid.svg" alt="phone icon" />
+            +44 75123456789
+        </p>
+        <p>
+            <img src="~/Icons/email.png" alt="email icon" />
+            SaqibWali@gmail.com
+        </p>
+        <p>
+            <img src="~/Icons/location-pin.png" alt="location icon" />
+            Nottingham Trent University, Nottingham, UK
+        </p>
+    </div>
+
+    <div class="form-container">
+        <form method="post" asp-antiforgery="true" id="contact-form">
+            <h2>Send Us a Message</h2>
+            <p>We would love to hear from you. Please fill out the form below.</p>
+
+            <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+            <!-- FIRST NAME -->
+            <div class="form-group">
+                <label asp-for="ContactInfo.FirstName"></label>
+                <input asp-for="ContactInfo.FirstName" class="form-control" />
+                <span asp-validation-for="ContactInfo.FirstName" class="text-danger"></span>
+            </div>
+
+            <!-- LAST NAME -->
+            <div class="form-group">
+                <label asp-for="ContactInfo.LastName"></label>
+                <input asp-for="ContactInfo.LastName" class="form-control" />
+                <span asp-validation-for="ContactInfo.LastName" class="text-danger"></span>
+            </div>
+
+            <!-- EMAIL -->
+            <div class="form-group">
+                <label asp-for="ContactInfo.Email"></label>
+                <input asp-for="ContactInfo.Email" class="form-control" />
+                <span asp-validation-for="ContactInfo.Email" class="text-danger"></span>
+            </div>
+
+            <!-- PHONE -->
+            <div class="form-group">
+                <label asp-for="ContactInfo.Phone"></label>
+                <input asp-for="ContactInfo.Phone" class="form-control" />
+                <span asp-validation-for="ContactInfo.Phone" class="text-danger"></span>
+            </div>
+
+            <!-- MESSAGE -->
+            <div class="form-group">
+                <label asp-for="ContactInfo.Message"></label>
+                <textarea asp-for="ContactInfo.Message" class="form-control"></textarea>
+                <span asp-validation-for="ContactInfo.Message" class="text-danger"></span>
+            </div>
+
+            <!-- CAPTCHA -->
+            <div class="form-group captcha-group">
+                <label>CAPTCHA *</label>
+                <div class="captcha-wrapper">
+                    <img id="captcha-image" alt="CAPTCHA area">
+                    <button type="button" id="refresh-captcha" class="refresh-btn">Reset</button>
+                </div>
+                <input type="text" id="captcha" name="captcha" placeholder="Enter the text above"
+                       required pattern="[A-Za-z0-9]+" />
+                <small id="captcha-error" class="error-message" style="display:none;"></small>
+            </div>
+
+            <!-- Submit -->
+            <button type="submit" class="submit-btn">Send Message</button>
+
+            <!-- SUCCESS MESSAGE (Below the button!) -->
+            @if (Model.IsSuccess)
+            {
+                <div id="form-success" class="success-message">
+                    ✅ Thank you! Your message has been sent successfully.
+                </div>
+            }
+        </form>
+    </div>
+</section>
+
+<!-- Customization Panel -->
+<div class="customization-icon">
+    <img src="~/Icons/customisation.png" alt="Settings Icon" id="customize-icon" />
+</div>
+
+<div class="customization-panel" id="customization-panel">
+    <div class="customization-header">
+        <h3>Customize Settings</h3>
+    </div>
+    <div class="customization-content">
+        <div class="customization-option">
+            <button id="increase-font">
+                <img src="~/Icons/plus-solid.svg" alt="Increase Font" />
+                Increase Font
+            </button>
+            <button id="decrease-font">
+                <img src="~/Icons/minus-solid.svg" alt="Decrease Font" />
+                Decrease Font
+            </button>
+        </div>
+        <div class="customization-option">
+            <button id="dark-mode">
+                <img src="~/Icons/night-mode.png" alt="Dark Mode" />
+                Dark Mode
+            </button>
+            <button id="light-mode">
+                <img src="~/Icons/sun.png" alt="Light Mode" />
+                Light Mode
+            </button>
+        </div>
+        <div class="customization-option">
+            <button id="reset-preferences">
+                <img src="~/Icons/reset.png" alt="Reset Preferences" />
+                Reset Preferences
+            </button>
+        </div>
+    </div>
+</div>
+

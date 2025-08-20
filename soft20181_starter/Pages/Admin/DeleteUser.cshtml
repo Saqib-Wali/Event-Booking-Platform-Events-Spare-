@@ -1,0 +1,26 @@
+﻿@page "{id}"
+@model soft20181_starter.Pages.Admin.DeleteUserModel
+@{
+    ViewData["Title"] = "Delete User";
+}
+
+<section class="admin-section">
+    <h2>Delete User</h2>
+
+    @if (Model.UserToDelete == null)
+    {
+        <p>User not found.</p>
+    }
+    else
+    {
+        <p>Are you sure you want to delete the following user?</p>
+        <p><strong>User ID:</strong> @Model.UserToDelete.Id</p>
+        <p><strong>Email:</strong> @Model.UserToDelete.Email</p>
+
+        <form method="post">
+            <input type="hidden" asp-for="UserToDelete.Id" />
+            <button class="btn btn-danger" type="submit">Confirm Delete</button>
+            <a asp-page="ManageUsers" class="btn btn-secondary">Cancel</a>
+        </form>
+    }
+</section>

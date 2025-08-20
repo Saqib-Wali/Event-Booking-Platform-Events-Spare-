@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\Event_Booking_Webiste.props" />
+</Project>

@@ -1,0 +1,135 @@
+﻿@page
+@model soft20181_starter.Pages.Admin.ContactMessagesModel
+@{
+    ViewData["Title"] = "Contact Messages";
+}
+
+<section class="admin-section">
+    <h2>@ViewData["Title"]</h2>
+
+    @if (Model.ContactMessages == null || !Model.ContactMessages.Any())
+    {
+        <p class="no-data">No contact messages found.</p>
+    }
+    else
+    {
+        <div class="table-card">
+            <table id="contactMessagesTable">
+                <thead>
+                    <tr>
+                        <th>Message ID</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Phone</th>
+                        <th>Message</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var msg in Model.ContactMessages)
+                    {
+                        <tr>
+                            <td>@msg.Id</td>
+                            <td>@($"{msg.FirstName} {msg.LastName}")</td>
+                            <td><a href="mailto:@msg.Email">@msg.Email</a></td>
+                            <td><a href="tel:@msg.Phone">@msg.Phone</a></td>
+                            <td>@msg.Message</td>
+                            <td class="text-center">
+                                <form method="post" asp-page-handler="Delete" asp-route-id="@msg.Id"
+                                      onsubmit="return confirm('Delete this message?');">
+                                    <button type="submit" class="btn-delete" title="Delete">Delete</button>
+                                </form>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+</section>
+
+<style>
+    /* Container & Spacing */
+    .admin-section {
+        width: 100%;
+        max-width: 1200px;
+        margin: 8rem auto 8rem; /* more bottom spacing to push footer down */ /* increased bottom margin for footer spacing */
+        padding: 2rem 1rem;
+    }
+
+        .admin-section h2 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: #222;
+        }
+
+    /* No Data */
+    .no-data {
+        text-align: center;
+        color: #666;
+        margin-top: 2rem;
+        font-size: 1.1rem;
+    }
+
+    /* Table Card */
+    .table-card {
+        background: #fff;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        overflow-x: auto;
+    }
+
+    #contactMessagesTable {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+        #contactMessagesTable th, #contactMessagesTable td {
+            padding: 1rem 1.25rem;
+            border-bottom: 1px solid #e2e2e2;
+            text-align: left;
+        }
+
+        #contactMessagesTable thead th {
+            background: #f9f9f9;
+            font-weight: 600;
+            border-bottom: 2px solid #dcdcdc;
+            position: sticky;
+            top: 0;
+            z-index: 1;
+        }
+
+        #contactMessagesTable tbody tr:nth-child(odd) {
+            background: #fcfcfc;
+        }
+        /* Removed hover highlight to always show full content */
+        #contactMessagesTable td.text-center {
+            text-align: center;
+        }
+
+        /* Links */
+        #contactMessagesTable a {
+            color: #007bff;
+            text-decoration: none;
+        }
+
+            #contactMessagesTable a:hover {
+                text-decoration: underline;
+            }
+
+    /* Delete Button */
+    .btn-delete {
+        background: #e74c3c;
+        color: #fff;
+        border: none;
+        padding: 0.5rem 0.75rem;
+        border-radius: 4px;
+        font-size: 0.9rem;
+        cursor: pointer;
+        transition: background 0.2s;
+    }
+
+        .btn-delete:hover {
+            background: #c0392b;
+        }
+</style>

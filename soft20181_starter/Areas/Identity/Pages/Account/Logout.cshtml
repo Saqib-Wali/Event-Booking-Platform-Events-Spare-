@@ -1,0 +1,24 @@
+﻿@page
+@model LogoutModel
+@{
+    ViewData["Title"] = "Log out";
+}
+
+<section class="container my-5 py-5">
+    <div class="text-center">
+        <h1 class="mb-4">@ViewData["Title"]</h1>
+
+        @if (User.Identity?.IsAuthenticated ?? false)
+        {
+            <form asp-area="Identity" asp-page="/Account/Logout" asp-route-returnUrl="@Url.Page("/", new { area = "" })" method="post">
+                <p class="mb-3">Are you sure you want to log out?</p>
+                <button type="submit" class="btn btn-danger btn-lg">Click here to Logout</button>
+            </form>
+        }
+        else
+        {
+            <p class="text-success fs-5">✅ You have successfully logged out.</p>
+            <a asp-page="/Index" class="btn btn-primary mt-3">Return to Home</a>
+        }
+    </div>
+</section>

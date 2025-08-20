@@ -1,0 +1,106 @@
+﻿@page
+@model soft20181_starter.Pages.Admin.ReportsModel
+@{
+    ViewData["Title"] = "Reports Dashboard";
+}
+
+<section class="admin-section">
+    <div class="admin-header">
+        <h2>@ViewData["Title"]</h2>
+        <p class="subtitle">Overview of system statistics</p>
+    </div>
+
+    <div class="cards-container">
+        <div class="card">
+            <div class="card-content">
+                <h3>Contact Messages</h3>
+                <p class="count">@Model.ContactMessagesCount</p>
+                <a asp-page="/Admin/ContactMessages" class="btn-primary">View Details</a>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-content">
+                <h3>Bookings</h3>
+                <p class="count">@Model.BookingsCount</p>
+                <a asp-page="/Admin/Bookings" class="btn-primary">View Details</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    /* Container */
+    .admin-section {
+        width: 100%;
+        max-width: 1200px;
+        margin: 8rem auto 8rem;
+        padding: 2rem 1rem;
+    }
+
+    .admin-header {
+        margin-bottom: 2rem;
+    }
+
+        .admin-header h2 {
+            font-size: 2.25rem;
+            color: #222;
+            margin: 0;
+        }
+
+    .subtitle {
+        color: #666;
+        margin-top: 0.5rem;
+        font-size: 1rem;
+    }
+
+    /* Cards Layout */
+    .cards-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 1.5rem;
+    }
+
+    .card {
+        background: #fff;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        overflow: hidden;
+        transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+
+
+    .card-content {
+        padding: 1.5rem;
+        text-align: center;
+    }
+
+        .card-content h3 {
+            margin: 0 0 0.75rem;
+            font-size: 1.25rem;
+            color: #333;
+        }
+
+    .count {
+        font-size: 2.5rem;
+        color: #17a2b8;
+        margin: 0 0 1rem;
+    }
+
+    /* Button */
+    .btn-primary {
+        display: inline-block;
+        padding: 0.5rem 1rem;
+        background: #17a2b8;
+        color: #fff;
+        border: none;
+        border-radius: 4px;
+        text-decoration: none;
+        font-size: 0.95rem;
+        transition: background 0.2s;
+    }
+
+        .btn-primary:hover {
+            background: #138496;
+        }
+</style>

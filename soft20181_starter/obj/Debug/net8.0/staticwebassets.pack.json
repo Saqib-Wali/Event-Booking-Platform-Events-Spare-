@@ -1,0 +1,549 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\Event_Booking_Webiste.bundle.scp.css",
+      "PackagePath": "staticwebassets\\Event_Booking_Webiste.a7aleg9c8m.bundle.scp.css"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\Icons\\Down Arrow.svg",
+      "PackagePath": "staticwebassets\\Icons\\Down Arrow.svg"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\Icons\\calendar.png",
+      "PackagePath": "staticwebassets\\Icons\\calendar.png"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\Icons\\customisation.png",
+      "PackagePath": "staticwebassets\\Icons\\customisation.png"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\Icons\\email.png",
+      "PackagePath": "staticwebassets\\Icons\\email.png"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\Icons\\location-pin.png",
+      "PackagePath": "staticwebassets\\Icons\\location-pin.png"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\Icons\\minus-solid.svg",
+      "PackagePath": "staticwebassets\\Icons\\minus-solid.svg"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\Icons\\night-mode.png",
+      "PackagePath": "staticwebassets\\Icons\\night-mode.png"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\Icons\\phone-solid.svg",
+      "PackagePath": "staticwebassets\\Icons\\phone-solid.svg"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\Icons\\plus-solid.svg",
+      "PackagePath": "staticwebassets\\Icons\\plus-solid.svg"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\Icons\\reset.png",
+      "PackagePath": "staticwebassets\\Icons\\reset.png"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\Icons\\setting.svg",
+      "PackagePath": "staticwebassets\\Icons\\setting.svg"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\Icons\\sun.png",
+      "PackagePath": "staticwebassets\\Icons\\sun.png"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\css\\style.css",
+      "PackagePath": "staticwebassets\\css\\style.css"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\09a51c28-401d-4608-9eae-e87259c27e91.jpeg",
+      "PackagePath": "staticwebassets\\images\\09a51c28-401d-4608-9eae-e87259c27e91.jpeg"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\103da21c-f8d7-4a08-8989-37b3abcaf033.jpeg",
+      "PackagePath": "staticwebassets\\images\\103da21c-f8d7-4a08-8989-37b3abcaf033.jpeg"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\2d347e5b-4605-47f1-ae35-359879cbf8b8.jpg",
+      "PackagePath": "staticwebassets\\images\\2d347e5b-4605-47f1-ae35-359879cbf8b8.jpg"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\3cc6f968-344c-4c2d-a1d4-c26a224db312.jpeg",
+      "PackagePath": "staticwebassets\\images\\3cc6f968-344c-4c2d-a1d4-c26a224db312.jpeg"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\5efe5796-8026-4ba5-8382-45a172369e3d.jpeg",
+      "PackagePath": "staticwebassets\\images\\5efe5796-8026-4ba5-8382-45a172369e3d.jpeg"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\60c88353-4b12-4a6c-8f51-6ba0cf524cf8.jpg",
+      "PackagePath": "staticwebassets\\images\\60c88353-4b12-4a6c-8f51-6ba0cf524cf8.jpg"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\614cd4a4-1ccd-46e4-93f5-d49abd6cb58c.jpg",
+      "PackagePath": "staticwebassets\\images\\614cd4a4-1ccd-46e4-93f5-d49abd6cb58c.jpg"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\6cfebc2f-f4f7-4d7b-a543-b925eac4af9a.jpg",
+      "PackagePath": "staticwebassets\\images\\6cfebc2f-f4f7-4d7b-a543-b925eac4af9a.jpg"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\7d043be4-b9f3-44fc-8339-1068dc3d3217.jpg",
+      "PackagePath": "staticwebassets\\images\\7d043be4-b9f3-44fc-8339-1068dc3d3217.jpg"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\8b995c57-8e9a-48d2-9e6d-0c8a6c03ffb7.jpg",
+      "PackagePath": "staticwebassets\\images\\8b995c57-8e9a-48d2-9e6d-0c8a6c03ffb7.jpg"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\97f42605-6560-41f6-b775-9d159c402caf.jpg",
+      "PackagePath": "staticwebassets\\images\\97f42605-6560-41f6-b775-9d159c402caf.jpg"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\99d58dc5-3f4d-49dc-adb2-2945916a89af.jpg",
+      "PackagePath": "staticwebassets\\images\\99d58dc5-3f4d-49dc-adb2-2945916a89af.jpg"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\9a8cd787-6738-468a-8bb2-7c0827cfa1ca.jpg",
+      "PackagePath": "staticwebassets\\images\\9a8cd787-6738-468a-8bb2-7c0827cfa1ca.jpg"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\About us\\Emily.jpg",
+      "PackagePath": "staticwebassets\\images\\About us\\Emily.jpg"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\About us\\Jane.jpg",
+      "PackagePath": "staticwebassets\\images\\About us\\Jane.jpg"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\About us\\John.jpg",
+      "PackagePath": "staticwebassets\\images\\About us\\John.jpg"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\About us\\our-vison.jpg",
+      "PackagePath": "staticwebassets\\images\\About us\\our-vison.jpg"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\About us\\ourmission.jpg",
+      "PackagePath": "staticwebassets\\images\\About us\\ourmission.jpg"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\Event-page\\Birmingham-Tech.jpg",
+      "PackagePath": "staticwebassets\\images\\Event-page\\Birmingham-Tech.jpg"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\Event-page\\Birmingham-night.jpg",
+      "PackagePath": "staticwebassets\\images\\Event-page\\Birmingham-night.jpg"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\Event-page\\London-Art.jpg",
+      "PackagePath": "staticwebassets\\images\\Event-page\\London-Art.jpg"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\Event-page\\London-Festival.jpg",
+      "PackagePath": "staticwebassets\\images\\Event-page\\London-Festival.jpg"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\Event-page\\London-Night.jpg",
+      "PackagePath": "staticwebassets\\images\\Event-page\\London-Night.jpg"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\Event-page\\banner.jpg",
+      "PackagePath": "staticwebassets\\images\\Event-page\\banner.jpg"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\Event-page\\lei-car.webp",
+      "PackagePath": "staticwebassets\\images\\Event-page\\lei-car.webp"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\Event-page\\not-fit.jpg",
+      "PackagePath": "staticwebassets\\images\\Event-page\\not-fit.jpg"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\Event-page\\not-yoga.jpg",
+      "PackagePath": "staticwebassets\\images\\Event-page\\not-yoga.jpg"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\Events-images\\birmingham.jpg",
+      "PackagePath": "staticwebassets\\images\\Events-images\\birmingham.jpg"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\Events-images\\london.jpg",
+      "PackagePath": "staticwebassets\\images\\Events-images\\london.jpg"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\Events-images\\london4k.jpeg",
+      "PackagePath": "staticwebassets\\images\\Events-images\\london4k.jpeg"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\Events-images\\nottingham.jpeg",
+      "PackagePath": "staticwebassets\\images\\Events-images\\nottingham.jpeg"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\Home-images\\Home-img 1.jpg",
+      "PackagePath": "staticwebassets\\images\\Home-images\\Home-img 1.jpg"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\Home-images\\Ourpartner\\KingPoint.png",
+      "PackagePath": "staticwebassets\\images\\Home-images\\Ourpartner\\KingPoint.png"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\Home-images\\Ourpartner\\Mingle-Map.png",
+      "PackagePath": "staticwebassets\\images\\Home-images\\Ourpartner\\Mingle-Map.png"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\Home-images\\Ourpartner\\Z-Groups.png",
+      "PackagePath": "staticwebassets\\images\\Home-images\\Ourpartner\\Z-Groups.png"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\Home-images\\Ourpartner\\Z-group.png",
+      "PackagePath": "staticwebassets\\images\\Home-images\\Ourpartner\\Z-group.png"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\Home-images\\Ourpartner\\logan-Services.png",
+      "PackagePath": "staticwebassets\\images\\Home-images\\Ourpartner\\logan-Services.png"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\Home-images\\Web-logo.png",
+      "PackagePath": "staticwebassets\\images\\Home-images\\Web-logo.png"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\Home-images\\background-banner-2.jpg",
+      "PackagePath": "staticwebassets\\images\\Home-images\\background-banner-2.jpg"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\Home-images\\business.png",
+      "PackagePath": "staticwebassets\\images\\Home-images\\business.png"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\Home-images\\calendar.png",
+      "PackagePath": "staticwebassets\\images\\Home-images\\calendar.png"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\Home-images\\stats-image.png",
+      "PackagePath": "staticwebassets\\images\\Home-images\\stats-image.png"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\Home-images\\ticket.png",
+      "PackagePath": "staticwebassets\\images\\Home-images\\ticket.png"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\about-us-page\\banner.jpg",
+      "PackagePath": "staticwebassets\\images\\about-us-page\\banner.jpg"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\bc72c3c4-aacc-470f-b12d-8085f6cc3e11.jpg",
+      "PackagePath": "staticwebassets\\images\\bc72c3c4-aacc-470f-b12d-8085f6cc3e11.jpg"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\booking.png",
+      "PackagePath": "staticwebassets\\images\\booking.png"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\bookmark.png",
+      "PackagePath": "staticwebassets\\images\\bookmark.png"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\c634d7bf-d6ff-4431-8701-cf0c3bb67413.jpg",
+      "PackagePath": "staticwebassets\\images\\c634d7bf-d6ff-4431-8701-cf0c3bb67413.jpg"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\c8075312-deab-45e4-924f-21823a54693f.jpg",
+      "PackagePath": "staticwebassets\\images\\c8075312-deab-45e4-924f-21823a54693f.jpg"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\contact-page\\call-center-8643477_1920.jpg",
+      "PackagePath": "staticwebassets\\images\\contact-page\\call-center-8643477_1920.jpg"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\df23882d-50ef-4eb7-bd24-5f5ac6d3740a.jpg",
+      "PackagePath": "staticwebassets\\images\\df23882d-50ef-4eb7-bd24-5f5ac6d3740a.jpg"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\ee4cee5f-e705-4fc7-911a-097b5d93341a.jpeg",
+      "PackagePath": "staticwebassets\\images\\ee4cee5f-e705-4fc7-911a-097b5d93341a.jpeg"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\f3230cc8-5129-4562-8803-d6f984e4fecd.jpg",
+      "PackagePath": "staticwebassets\\images\\f3230cc8-5129-4562-8803-d6f984e4fecd.jpg"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\favicon\\favicon.ico",
+      "PackagePath": "staticwebassets\\images\\favicon\\favicon.ico"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\images\\ff29232a-b4af-4209-a887-785aafa19912.jpg",
+      "PackagePath": "staticwebassets\\images\\ff29232a-b4af-4209-a887-785aafa19912.jpg"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\js\\javascript.js",
+      "PackagePath": "staticwebassets\\js\\javascript.js"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\json\\events.json",
+      "PackagePath": "staticwebassets\\json\\events.json"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\json\\feature-events.json",
+      "PackagePath": "staticwebassets\\json\\feature-events.json"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\jquery-3.7.1.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-3.7.1.min.js"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.Event_Booking_Webiste.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.Event_Booking_Webiste.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.Event_Booking_Webiste.props",
+      "PackagePath": "build\\Event_Booking_Webiste.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.Event_Booking_Webiste.props",
+      "PackagePath": "buildMultiTargeting\\Event_Booking_Webiste.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.Event_Booking_Webiste.props",
+      "PackagePath": "buildTransitive\\Event_Booking_Webiste.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

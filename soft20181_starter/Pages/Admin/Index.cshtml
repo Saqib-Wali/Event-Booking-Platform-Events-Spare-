@@ -1,0 +1,217 @@
+﻿@page
+@model soft20181_starter.Pages.Admin.IndexModel
+@{
+    ViewData["Title"] = "Admin Dashboard";
+}
+
+<!-- Font Awesome -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" integrity="sha512-pV5lZ6w..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<section class="admin-dashboard">
+    <div class="container">
+        <!-- Header -->
+        <div class="dashboard-header">
+            <h1><i class="fas fa-tools"></i> Admin Dashboard</h1>
+            <p>Manage your application's data and users efficiently.</p>
+        </div>
+
+        <!-- Stats Grid -->
+        <div class="admin-stats">
+            <div class="stat-box">
+                <div class="stat-icon"><i class="fas fa-calendar-alt"></i></div>
+                <h3>@Model.TotalEvents</h3>
+                <p>Total Events</p>
+            </div>
+            <div class="stat-box">
+                <div class="stat-icon"><i class="fas fa-star"></i></div>
+                <h3>@Model.TotalFeaturedEvents</h3>
+                <p>Featured Events</p>
+            </div>
+            <div class="stat-box">
+                <div class="stat-icon"><i class="fas fa-shopping-cart"></i></div>
+                <h3>@Model.TotalBookings</h3>
+                <p>Total Bookings</p>
+            </div>
+            <div class="stat-box">
+                <div class="stat-icon"><i class="fas fa-chart-line"></i></div>
+                <h3>@Model.RecentWeekBookings</h3>
+                <p>Bookings This Week</p>
+            </div>
+            <div class="stat-box">
+                <div class="stat-icon"><i class="fas fa-users"></i></div>
+                <h3>@Model.TotalUsers</h3>
+                <p>Registered Users</p>
+            </div>
+            <div class="stat-box">
+                <div class="stat-icon"><i class="fas fa-envelope"></i></div>
+                <h3>@Model.TotalContactMessages</h3>
+                <p>Contact Messages</p>
+            </div>
+        </div>
+
+        <!-- Actions Cards -->
+        <div class="admin-cards">
+            <a asp-page="./ManageEvents" class="admin-card">
+                <div class="card-icon"><i class="fas fa-calendar-plus"></i></div>
+                <h2>Manage Events</h2>
+                <p>Create, update, or delete events and bookings.</p>
+            </a>
+            @if (User.IsInRole("Admin"))
+            {
+                <a asp-page="./ManageUsers" class="admin-card">
+                    <div class="card-icon"><i class="fas fa-users-cog"></i></div>
+                    <h2>Manage Users</h2>
+                    <p>View, promote, or delete registered users.</p>
+                </a>
+            }
+            <a asp-page="./Reports" class="admin-card">
+                <div class="card-icon"><i class="fas fa-chart-bar"></i></div>
+                <h2>Reports</h2>
+                <p>View contact messages and bookings.</p>
+            </a>
+        </div>
+    </div>
+</section>
+
+<style>
+    /* Base Styles */
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background-color: #f8f9fc;
+        color: #2e3a59;
+    }
+
+    .admin-dashboard {
+        padding-top: 120px;
+        width: 100%;
+        min-height: 100vh;
+        /* subtle gradient background */
+        background: linear-gradient(180deg, #ffffff 0%, #f1f3f6 100%);
+    }
+
+    .container {
+        max-width: 1100px;
+        margin: 80px auto;
+        padding: 0 20px;
+    }
+
+    /* Header */
+    .dashboard-header {
+        text-align: left;
+        margin-bottom: 30px;
+    }
+
+        .dashboard-header h1 {
+            font-size: 2.3rem;
+            margin: 0;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: #2c3e50;
+        }
+
+        .dashboard-header p {
+            margin: 6px 0 0;
+            font-size: 0.95rem;
+            color: #858796;
+        }
+
+    /* Stats Grid */
+    .admin-stats {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 16px;
+        margin-bottom: 50px;
+    }
+
+    .stat-box {
+        background: #ffffff;
+        padding: 16px;
+        border-radius: 8px;
+        box-shadow: 0 1px 6px rgba(0,0,0,0.04);
+        text-align: center;
+        border-top: 3px solid #4e73df;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+        .stat-box:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+    .stat-icon {
+        font-size: 1.6rem;
+        color: #4e73df;
+        margin-bottom: 8px;
+        transition: transform 0.2s ease;
+    }
+
+    .stat-box:hover .stat-icon {
+        transform: scale(1.1);
+    }
+
+    .stat-box h3 {
+        margin: 0;
+        font-size: 1.6rem;
+        color: #2e3a59;
+    }
+
+    .stat-box p {
+        margin: 4px 0 0;
+        font-size: 0.85rem;
+        color: #858796;
+    }
+
+    /* Action Cards */
+    .admin-cards {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 30px;
+        margin-bottom: 40px;
+        padding-top: 20px;
+    }
+
+    .admin-card {
+        background: #ffffff;
+        border-radius: 10px;
+        padding: 30px 20px;
+        text-decoration: none;
+        color: #2e3a59;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+        border-top: 4px solid #2c3e50;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+        .admin-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+        }
+
+    .card-icon {
+        font-size: 2.2rem;
+        color: #2c3e50;
+        margin-bottom: 15px;
+        transition: transform 0.2s ease, color 0.2s ease;
+    }
+
+
+
+    .admin-card h2 {
+        font-size: 1.3rem;
+        margin: 0 0 10px;
+        color: #2c3e50;
+    }
+
+    .admin-card p {
+        font-size: 0.9rem;
+        color: #858796;
+        text-align: center;
+        margin: 0;
+    }
+
+
+</style>

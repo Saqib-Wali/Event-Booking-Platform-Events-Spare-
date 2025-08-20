@@ -1,0 +1,187 @@
+﻿@page "{id?}"
+@model soft20181_starter.Pages.Admin.ManageEventFormModel
+@{
+    ViewData["Title"] = Model.IsEditMode ? "Edit Event" : "Add New Event";
+}
+
+<section class="event-form-container">
+    <h2>@ViewData["Title"]</h2>
+
+    <form method="post" enctype="multipart/form-data">
+        <input type="hidden" asp-for="Event.Id" />
+
+        <div class="form-grid">
+            <div class="form-group">
+                <label>Name</label>
+                <input asp-for="Event.Name" class="form-control" />
+                <span asp-validation-for="Event.Name" class="text-error"></span>
+            </div>
+
+            <div class="form-group">
+                <label>Price</label>
+                <input asp-for="Event.Price" class="form-control" />
+                <span asp-validation-for="Event.Price" class="text-error"></span>
+            </div>
+
+            <div class="form-group">
+                <label>Date & Time</label>
+                <input asp-for="Event.DateTime" class="form-control" type="datetime-local" />
+            </div>
+
+            <div class="form-group">
+                <label>Location</label>
+                <input asp-for="Event.Location" class="form-control" />
+            </div>
+
+            <div class="form-group">
+                <label>City</label>
+                <select asp-for="Event.City" class="form-control">
+                    <option value="">Select City</option>
+                    <option>London</option>
+                    <option>Birmingham</option>
+                    <option>Leicester</option>
+                    <option>Nottingham</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Category</label>
+                <select asp-for="Event.Category" class="form-control">
+                    <option value="">Select Category</option>
+                    <option>Festivals</option>
+                    <option>Music</option>
+                    <option>Conferences</option>
+                    <option>Art</option>
+                    <option>Health & Wellness</option>
+                    <option>Theatre & Drama</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Event.MaxAttendees"></label>
+                <input asp-for="Event.MaxAttendees" class="form-control" type="number" min="10" />
+                <span asp-validation-for="Event.MaxAttendees" class="text-error"></span>
+            </div>
+
+            @if (Model.IsEditMode)
+            {
+                <div class="form-group">
+                    <label>Current Attendees</label>
+                    <input value="@Model.Event.CurrentAttendees" class="form-control" disabled />
+                </div>
+            }
+
+            <div class="form-group full">
+                <label>Description</label>
+                <textarea asp-for="Event.Description" class="form-control" rows="4"></textarea>
+            </div>
+
+            <div class="form-group full">
+                <label>Upload Image</label>
+                <input asp-for="ImageFile" type="file" class="form-control" accept="image/*" />
+            </div>
+
+            @if (!string.IsNullOrEmpty(Model.Event.Image))
+            {
+                <div class="form-group full">
+                    <label>Current Image:</label>
+                    <img src="@Model.Event.Image" class="img-preview" />
+                </div>
+                <input type="hidden" asp-for="Event.Image" />
+            }
+        </div>
+
+        <div class="form-actions">
+            <button type="submit" class="submit-btn">Save Event</button>
+            <a href="/Admin/ManageEvents" class="cancel-btn">Cancel</a>
+        </div>
+    </form>
+</section>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
+
+<style>
+    .event-form-container {
+        max-width: 900px;
+        margin: 160px auto;
+        padding: 30px;
+        background: #fff;
+        border: 1px solid #ddd;
+        border-radius: 10px;
+    }
+
+        .event-form-container h2 {
+            margin-bottom: 25px;
+            text-align: center;
+            font-size: 1.8rem;
+        }
+
+    .form-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 20px;
+    }
+
+    .form-group {
+        display: flex;
+        flex-direction: column;
+    }
+
+        .form-group.full {
+            grid-column: span 2;
+        }
+
+    .form-control {
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        font-size: 1rem;
+    }
+
+    .text-error {
+        color: red;
+        font-size: 0.9rem;
+        margin-top: 4px;
+    }
+
+    .form-actions {
+        margin-top: 30px;
+        text-align: center;
+    }
+
+    .submit-btn {
+        background-color: orange;
+        color: white;
+        border: none;
+        padding: 12px 25px;
+        border-radius: 5px;
+        font-size: 1rem;
+        cursor: pointer;
+        margin-right: 10px;
+    }
+
+    .cancel-btn {
+        background-color: #6c757d;
+        color: white;
+        text-decoration: none;
+        padding: 12px 20px;
+        border-radius: 5px;
+    }
+
+    .submit-btn:hover {
+        background-color: #0056b3;
+    }
+
+    .cancel-btn:hover {
+        background-color: #5a6268;
+    }
+
+    .img-preview {
+        max-width: 200px;
+        margin-top: 10px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+</style>

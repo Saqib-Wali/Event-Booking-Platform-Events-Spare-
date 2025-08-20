@@ -1,0 +1,137 @@
+﻿@page
+@model soft20181_starter.Pages.MyBookingsModel
+@{
+    ViewData["Title"] = "My Bookings";
+}
+
+<section class="bookings-section">
+    <h2>My Booked Events</h2>
+
+    @if (!string.IsNullOrEmpty(Model.FeedbackMessage))
+    {
+        <div class="alert alert-success">
+            @Model.FeedbackMessage
+        </div>
+    }
+
+    @if (!Model.Bookings.Any())
+    {
+        <div class="no-bookings">
+            <p>You haven’t booked any events yet. <a asp-page="/Events">Browse upcoming events</a>.</p>
+        </div>
+    }
+    else
+    {
+        <div class="bookings-grid">
+            @foreach (var booking in Model.Bookings)
+            {
+                <div class="booking-card">
+                    <h3>@booking.Event.Name</h3>
+                    <time>@booking.Event.DateTime</time>
+                    <p><strong>Location:</strong> @booking.Event.Location</p>
+                    <p><strong>Booked On:</strong> @booking.BookingDate.ToString("f")</p>
+                    <div class="action-buttons">
+                        <a asp-page="/Ticket" asp-route-id="@booking.Id" class="btn btn-view">View Ticket</a>
+                        <form method="post" asp-page-handler="Cancel" class="inline-form">
+                            <input type="hidden" name="bookingId" value="@booking.Id" />
+                            <button type="submit" class="btn btn-cancel">Cancel</button>
+                        </form>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+</section>
+
+<style>
+    .bookings-section {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 9rem 1rem;
+    }
+
+        .bookings-section h2 {
+            text-align: center;
+            margin-bottom: 2rem;
+            font-size: 2rem;
+        }
+
+    .no-bookings {
+        text-align: center;
+        font-style: italic;
+        color: #666;
+        margin-top: 2rem;
+    }
+
+    .bookings-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 2rem;
+    }
+
+    .booking-card {
+        background: #fff;
+        border: 1px solid #ddd;
+        border-radius: 6px;
+        padding: 1.5rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+        .booking-card h3 {
+            margin: 0 0 0.5rem;
+            font-size: 1.2rem;
+            color: #333;
+        }
+
+        .booking-card time {
+            display: block;
+            font-size: 0.9rem;
+            color: #555;
+            margin-bottom: 1rem;
+        }
+
+        .booking-card p {
+            margin: 0.4rem 0;
+            font-size: 0.9rem;
+            color: #444;
+        }
+
+    .action-buttons {
+        margin-top: 1.5rem;
+        display: flex;
+        gap: 1rem;
+    }
+
+    .inline-form {
+        margin: 0;
+    }
+
+    .btn {
+        padding: 0.6rem 1rem;
+        font-size: 0.9rem;
+        border-radius: 4px;
+        text-decoration: none;
+        border: none;
+        cursor: pointer;
+    }
+
+    .btn-view {
+        background: #17a2b8;
+        color: #fff;
+    }
+
+    .btn-cancel {
+        background: #dc3545;
+        color: #fff;
+    }
+
+    .alert {
+        margin-bottom: 1.5rem;
+        padding: 0.75rem 1rem;
+        border-radius: 4px;
+        background-color: #d4edda;
+        color: #155724;
+    }
+</style>

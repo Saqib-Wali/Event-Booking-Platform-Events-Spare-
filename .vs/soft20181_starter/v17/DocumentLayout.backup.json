@@ -1,0 +1,1330 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\pages\\contact.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\pages\\contact.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\pages\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\pages\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\pages\\mybookings.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\pages\\mybookings.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\pages\\mybookings.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\pages\\mybookings.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\pages\\myfavorites.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\pages\\myfavorites.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\pages\\myfavorites.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\pages\\myfavorites.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\pages\\ticket.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\pages\\ticket.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\pages\\ticket.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\pages\\ticket.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\pages\\myaccount.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\pages\\myaccount.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\pages\\myaccount.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\pages\\myaccount.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\models\\theevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\models\\theevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\models\\favoriteevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\models\\favoriteevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\models\\eventbooking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\models\\eventbooking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\models\\eventappdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\models\\eventappdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\models\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\models\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\wwwroot\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\wwwroot\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\pages\\eventdetail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\pages\\eventdetail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\pages\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\pages\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\pages\\events.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\pages\\events.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\pages\\events.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\pages\\events.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\event_booking_webiste.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\event_booking_webiste.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\pages\\admin\\userdetails.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\pages\\admin\\userdetails.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\pages\\admin\\contactmessages.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\pages\\admin\\contactmessages.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\wwwroot\\js\\javascript.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\wwwroot\\js\\javascript.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\pages\\admin\\reports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\pages\\admin\\reports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\pages\\admin\\manageusers.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\pages\\admin\\manageusers.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\pages\\admin\\deleteuser.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\pages\\admin\\deleteuser.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\pages\\admin\\manageusers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\pages\\admin\\manageusers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\pages\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\pages\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\pages\\admin\\manageevents.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\pages\\admin\\manageevents.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\pages\\admin\\userdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\pages\\admin\\userdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\pages\\admin\\bookings.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\pages\\admin\\bookings.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\pages\\admin\\manageevents.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\pages\\admin\\manageevents.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\pages\\admin\\manageeventform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\pages\\admin\\manageeventform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\pages\\eventdetail.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\pages\\eventdetail.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\pages\\admin\\manageeventform.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\pages\\admin\\manageeventform.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\areas\\identity\\pages\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\areas\\identity\\pages\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\areas\\identity\\pages\\account\\resetpassword.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\areas\\identity\\pages\\account\\resetpassword.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\pages\\aboutus.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\pages\\aboutus.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\areas\\identity\\pages\\account\\resetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\areas\\identity\\pages\\account\\resetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\areas\\identity\\pages\\account\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\areas\\identity\\pages\\account\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\pages\\aboutus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\pages\\aboutus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\pages\\admin\\contactmessages.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\pages\\admin\\contactmessages.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\pages\\admin\\bookings.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\pages\\admin\\bookings.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\pages\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\pages\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\pages\\admin\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\pages\\admin\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\pages\\admin\\reports.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\pages\\admin\\reports.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\pages\\admin\\deleteuser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\pages\\admin\\deleteuser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\pages\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\pages\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\migrations\\20250329192820_addisfeaturedtoevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\migrations\\20250329192820_addisfeaturedtoevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\migrations\\20250329075505_updateeventreviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\migrations\\20250329075505_updateeventreviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\migrations\\20250329074256_addeventreviewtable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\migrations\\20250329074256_addeventreviewtable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\migrations\\20250325231738_initialsetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\migrations\\20250325231738_initialsetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\migrations\\20250329073059_addfavoriteeventtable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\migrations\\20250329073059_addfavoriteeventtable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\migrations\\20250328155519_adduserinfotobookings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\migrations\\20250328155519_adduserinfotobookings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\migrations\\20250328155150_makeuseremailnullable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\migrations\\20250328155150_makeuseremailnullable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\migrations\\20250328154931_adduserinfotoeventbooking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\migrations\\20250328154931_adduserinfotoeventbooking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\migrations\\20250328154531_addeventbookinglogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\migrations\\20250328154531_addeventbookinglogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\migrations\\20250328153018_addedattendeelimmitstotheevnts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\migrations\\20250328153018_addedattendeelimmitstotheevnts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\migrations\\20250328014336_updatecontactmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\migrations\\20250328014336_updatecontactmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\areas\\identity\\pages\\account\\manage\\_managenav.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\areas\\identity\\pages\\account\\manage\\_managenav.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\areas\\identity\\pages\\account\\manage\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\areas\\identity\\pages\\account\\manage\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\areas\\identity\\pages\\account\\manage\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\areas\\identity\\pages\\account\\manage\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\areas\\identity\\pages\\account\\manage\\managenavpages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\areas\\identity\\pages\\account\\manage\\managenavpages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\migrations\\20250326000450_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\migrations\\20250326000450_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\wwwroot\\json\\feature-events.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\wwwroot\\json\\feature-events.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|d:\\university files\\year 2 (ntu)\\term 2\\assignments\\soft20181  - internet apllication prog\\final work cwk2\\internet_applcaition_cwk2\\internet_applcaition_cwk2\\soft20181_starter\\wwwroot\\json\\events.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3480F3A6-C6A8-4621-B448-34EAB2A8E36C}|soft20181_starter\\Event_Booking_Webiste.csproj|solutionrelative:soft20181_starter\\wwwroot\\json\\events.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Program.cs",
+              "RelativeDocumentMoniker": "soft20181_starter\\Program.cs",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Program.cs",
+              "RelativeToolTip": "soft20181_starter\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-25T22:57:34.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Ticket.cshtml",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Ticket.cshtml",
+              "RelativeDocumentMoniker": "soft20181_starter\\Pages\\Ticket.cshtml",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Ticket.cshtml",
+              "RelativeToolTip": "soft20181_starter\\Pages\\Ticket.cshtml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAACUAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-25T21:32:42.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "soft20181_starter\\Pages\\Index.cshtml.cs",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "soft20181_starter\\Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAuwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T08:06:19.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Contact.cshtml",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Contact.cshtml",
+              "RelativeDocumentMoniker": "soft20181_starter\\Pages\\Contact.cshtml",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Contact.cshtml",
+              "RelativeToolTip": "soft20181_starter\\Pages\\Contact.cshtml",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAUwHsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-25T21:35:37.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Contact.cshtml.cs",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Contact.cshtml.cs",
+              "RelativeDocumentMoniker": "soft20181_starter\\Pages\\Contact.cshtml.cs",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Contact.cshtml.cs",
+              "RelativeToolTip": "soft20181_starter\\Pages\\Contact.cshtml.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAiwAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-26T00:22:50.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MyBookings.cshtml",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\MyBookings.cshtml",
+              "RelativeDocumentMoniker": "soft20181_starter\\Pages\\MyBookings.cshtml",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\MyBookings.cshtml",
+              "RelativeToolTip": "soft20181_starter\\Pages\\MyBookings.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-29T06:47:37.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MyAccount.cshtml.cs",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\MyAccount.cshtml.cs",
+              "RelativeDocumentMoniker": "soft20181_starter\\Pages\\MyAccount.cshtml.cs",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\MyAccount.cshtml.cs",
+              "RelativeToolTip": "soft20181_starter\\Pages\\MyAccount.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T08:05:47.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MyAccount.cshtml",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\MyAccount.cshtml",
+              "RelativeDocumentMoniker": "soft20181_starter\\Pages\\MyAccount.cshtml",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\MyAccount.cshtml",
+              "RelativeToolTip": "soft20181_starter\\Pages\\MyAccount.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-25T21:32:17.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Ticket.cshtml.cs",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Ticket.cshtml.cs",
+              "RelativeDocumentMoniker": "soft20181_starter\\Pages\\Ticket.cshtml.cs",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Ticket.cshtml.cs",
+              "RelativeToolTip": "soft20181_starter\\Pages\\Ticket.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T06:58:56.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MyFavorites.cshtml",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\MyFavorites.cshtml",
+              "RelativeDocumentMoniker": "soft20181_starter\\Pages\\MyFavorites.cshtml",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\MyFavorites.cshtml",
+              "RelativeToolTip": "soft20181_starter\\Pages\\MyFavorites.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-29T07:35:25.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MyFavorites.cshtml.cs",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\MyFavorites.cshtml.cs",
+              "RelativeDocumentMoniker": "soft20181_starter\\Pages\\MyFavorites.cshtml.cs",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\MyFavorites.cshtml.cs",
+              "RelativeToolTip": "soft20181_starter\\Pages\\MyFavorites.cshtml.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAIwBMAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T07:35:33.631Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MyBookings.cshtml.cs",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\MyBookings.cshtml.cs",
+              "RelativeDocumentMoniker": "soft20181_starter\\Pages\\MyBookings.cshtml.cs",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\MyBookings.cshtml.cs",
+              "RelativeToolTip": "soft20181_starter\\Pages\\MyBookings.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T06:48:04.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "soft20181_starter\\Pages\\Index.cshtml",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Index.cshtml",
+              "RelativeToolTip": "soft20181_starter\\Pages\\Index.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAEEAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-25T21:35:12.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TheEvent.cs",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Models\\TheEvent.cs",
+              "RelativeDocumentMoniker": "soft20181_starter\\Models\\TheEvent.cs",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Models\\TheEvent.cs",
+              "RelativeToolTip": "soft20181_starter\\Models\\TheEvent.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-25T23:06:32.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FavoriteEvent.cs",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Models\\FavoriteEvent.cs",
+              "RelativeDocumentMoniker": "soft20181_starter\\Models\\FavoriteEvent.cs",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Models\\FavoriteEvent.cs",
+              "RelativeToolTip": "soft20181_starter\\Models\\FavoriteEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T07:29:43.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "EventBooking.cs",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Models\\EventBooking.cs",
+              "RelativeDocumentMoniker": "soft20181_starter\\Models\\EventBooking.cs",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Models\\EventBooking.cs",
+              "RelativeToolTip": "soft20181_starter\\Models\\EventBooking.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAADwvxwAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T15:40:01.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "EventAppDbContext.cs",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Models\\EventAppDbContext.cs",
+              "RelativeDocumentMoniker": "soft20181_starter\\Models\\EventAppDbContext.cs",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Models\\EventAppDbContext.cs",
+              "RelativeToolTip": "soft20181_starter\\Models\\EventAppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-25T22:57:14.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Contact.cs",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Models\\Contact.cs",
+              "RelativeDocumentMoniker": "soft20181_starter\\Models\\Contact.cs",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Models\\Contact.cs",
+              "RelativeToolTip": "soft20181_starter\\Models\\Contact.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-25T23:08:34.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Models\\AppUser.cs",
+              "RelativeDocumentMoniker": "soft20181_starter\\Models\\AppUser.cs",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Models\\AppUser.cs",
+              "RelativeToolTip": "soft20181_starter\\Models\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-25T22:56:49.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "style.css",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\css\\style.css",
+              "RelativeDocumentMoniker": "soft20181_starter\\wwwroot\\css\\style.css",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\css\\style.css",
+              "RelativeToolTip": "soft20181_starter\\wwwroot\\css\\style.css",
+              "ViewState": "AgIAANoMAAAAAAAAAAAcwPYMAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-03-26T00:01:24.233Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "soft20181_starter\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeToolTip": "soft20181_starter\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAwwDsAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-25T23:50:08.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Events.cshtml.cs",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Events.cshtml.cs",
+              "RelativeDocumentMoniker": "soft20181_starter\\Pages\\Events.cshtml.cs",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Events.cshtml.cs",
+              "RelativeToolTip": "soft20181_starter\\Pages\\Events.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-26T00:22:34.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Events.cshtml",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Events.cshtml",
+              "RelativeDocumentMoniker": "soft20181_starter\\Pages\\Events.cshtml",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Events.cshtml",
+              "RelativeToolTip": "soft20181_starter\\Pages\\Events.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-25T21:23:48.726Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "EventDetail.cshtml",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\EventDetail.cshtml",
+              "RelativeDocumentMoniker": "soft20181_starter\\Pages\\EventDetail.cshtml",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\EventDetail.cshtml",
+              "RelativeToolTip": "soft20181_starter\\Pages\\EventDetail.cshtml",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAmwKQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-25T21:24:26.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "soft20181_starter\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "soft20181_starter\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-25T21:37:34.114Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "soft20181_starter\\Pages\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "soft20181_starter\\Pages\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAiwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-25T23:45:14.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Reports.cshtml",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Admin\\Reports.cshtml",
+              "RelativeDocumentMoniker": "soft20181_starter\\Pages\\Admin\\Reports.cshtml",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Admin\\Reports.cshtml",
+              "RelativeToolTip": "soft20181_starter\\Pages\\Admin\\Reports.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAwwCMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-25T21:28:45.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "soft20181_starter\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "soft20181_starter\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAADwvzYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-25T23:50:06.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "javascript.js",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\js\\javascript.js",
+              "RelativeDocumentMoniker": "soft20181_starter\\wwwroot\\js\\javascript.js",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\js\\javascript.js",
+              "RelativeToolTip": "soft20181_starter\\wwwroot\\js\\javascript.js",
+              "ViewState": "AgIAALUAAAAAAAAAAIBJwLgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-04-24T22:56:22.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ContactMessages.cshtml",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Admin\\ContactMessages.cshtml",
+              "RelativeDocumentMoniker": "soft20181_starter\\Pages\\Admin\\ContactMessages.cshtml",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Admin\\ContactMessages.cshtml",
+              "RelativeToolTip": "soft20181_starter\\Pages\\Admin\\ContactMessages.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAYwDcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-28T14:02:29.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "UserDetails.cshtml.cs",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Admin\\UserDetails.cshtml.cs",
+              "RelativeDocumentMoniker": "soft20181_starter\\Pages\\Admin\\UserDetails.cshtml.cs",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Admin\\UserDetails.cshtml.cs",
+              "RelativeToolTip": "soft20181_starter\\Pages\\Admin\\UserDetails.cshtml.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAYwIwAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T12:49:36.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ManageUsers.cshtml.cs",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Admin\\ManageUsers.cshtml.cs",
+              "RelativeDocumentMoniker": "soft20181_starter\\Pages\\Admin\\ManageUsers.cshtml.cs",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Admin\\ManageUsers.cshtml.cs",
+              "RelativeToolTip": "soft20181_starter\\Pages\\Admin\\ManageUsers.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T03:19:26.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "DeleteUser.cshtml.cs",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Admin\\DeleteUser.cshtml.cs",
+              "RelativeDocumentMoniker": "soft20181_starter\\Pages\\Admin\\DeleteUser.cshtml.cs",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Admin\\DeleteUser.cshtml.cs",
+              "RelativeToolTip": "soft20181_starter\\Pages\\Admin\\DeleteUser.cshtml.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAuwB4AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T12:50:35.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ManageUsers.cshtml",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Admin\\ManageUsers.cshtml",
+              "RelativeDocumentMoniker": "soft20181_starter\\Pages\\Admin\\ManageUsers.cshtml",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Admin\\ManageUsers.cshtml",
+              "RelativeToolTip": "soft20181_starter\\Pages\\Admin\\ManageUsers.cshtml",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAwwDQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-25T21:28:30.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "soft20181_starter\\Pages\\Admin\\Index.cshtml",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Admin\\Index.cshtml",
+              "RelativeToolTip": "soft20181_starter\\Pages\\Admin\\Index.cshtml",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAwwGIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-25T21:28:00.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ManageEvents.cshtml.cs",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Admin\\ManageEvents.cshtml.cs",
+              "RelativeDocumentMoniker": "soft20181_starter\\Pages\\Admin\\ManageEvents.cshtml.cs",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Admin\\ManageEvents.cshtml.cs",
+              "RelativeToolTip": "soft20181_starter\\Pages\\Admin\\ManageEvents.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T03:19:05.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "UserDetails.cshtml",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Admin\\UserDetails.cshtml",
+              "RelativeDocumentMoniker": "soft20181_starter\\Pages\\Admin\\UserDetails.cshtml",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Admin\\UserDetails.cshtml",
+              "RelativeToolTip": "soft20181_starter\\Pages\\Admin\\UserDetails.cshtml",
+              "ViewState": "AgIAAEMAAAAAAAAAAADwv1MAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-28T12:49:18.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Bookings.cshtml",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Admin\\Bookings.cshtml",
+              "RelativeDocumentMoniker": "soft20181_starter\\Pages\\Admin\\Bookings.cshtml",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Admin\\Bookings.cshtml",
+              "RelativeToolTip": "soft20181_starter\\Pages\\Admin\\Bookings.cshtml",
+              "ViewState": "AgIAACMAAAAAAAAAAAAwwDkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-28T14:02:56.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ManageEvents.cshtml",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Admin\\ManageEvents.cshtml",
+              "RelativeDocumentMoniker": "soft20181_starter\\Pages\\Admin\\ManageEvents.cshtml",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Admin\\ManageEvents.cshtml",
+              "RelativeToolTip": "soft20181_starter\\Pages\\Admin\\ManageEvents.cshtml",
+              "ViewState": "AgIAABoAAAAAAAAAAAAwwEAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-25T21:28:14.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ManageEventForm.cshtml",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Admin\\ManageEventForm.cshtml",
+              "RelativeDocumentMoniker": "soft20181_starter\\Pages\\Admin\\ManageEventForm.cshtml",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Admin\\ManageEventForm.cshtml",
+              "RelativeToolTip": "soft20181_starter\\Pages\\Admin\\ManageEventForm.cshtml",
+              "ViewState": "AgIAAIIAAAAAAAAAAAAYwJoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-28T11:39:02.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "EventDetail.cshtml.cs",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\EventDetail.cshtml.cs",
+              "RelativeDocumentMoniker": "soft20181_starter\\Pages\\EventDetail.cshtml.cs",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\EventDetail.cshtml.cs",
+              "RelativeToolTip": "soft20181_starter\\Pages\\EventDetail.cshtml.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAcwIEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-26T00:22:41.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ManageEventForm.cshtml.cs",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Admin\\ManageEventForm.cshtml.cs",
+              "RelativeDocumentMoniker": "soft20181_starter\\Pages\\Admin\\ManageEventForm.cshtml.cs",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Admin\\ManageEventForm.cshtml.cs",
+              "RelativeToolTip": "soft20181_starter\\Pages\\Admin\\ManageEventForm.cshtml.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwDIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T11:39:14.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Register.cshtml.cs",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeDocumentMoniker": "soft20181_starter\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeToolTip": "soft20181_starter\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ViewState": "AgIAAIsAAAAAAAAAAAAQwJ0AAAB6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-26T00:07:47.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "soft20181_starter\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeToolTip": "soft20181_starter\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAswBYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-04T12:57:33.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Logout.cshtml",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "RelativeDocumentMoniker": "soft20181_starter\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "RelativeToolTip": "soft20181_starter\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAqwBMAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-26T00:02:49.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "ResetPassword.cshtml.cs",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Areas\\Identity\\Pages\\Account\\ResetPassword.cshtml.cs",
+              "RelativeDocumentMoniker": "soft20181_starter\\Areas\\Identity\\Pages\\Account\\ResetPassword.cshtml.cs",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Areas\\Identity\\Pages\\Account\\ResetPassword.cshtml.cs",
+              "RelativeToolTip": "soft20181_starter\\Areas\\Identity\\Pages\\Account\\ResetPassword.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAwAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-04T12:57:41.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "AboutUs.cshtml.cs",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\AboutUs.cshtml.cs",
+              "RelativeDocumentMoniker": "soft20181_starter\\Pages\\AboutUs.cshtml.cs",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\AboutUs.cshtml.cs",
+              "RelativeToolTip": "soft20181_starter\\Pages\\AboutUs.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-04T12:49:40.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "ResetPassword.cshtml",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Areas\\Identity\\Pages\\Account\\ResetPassword.cshtml",
+              "RelativeDocumentMoniker": "soft20181_starter\\Areas\\Identity\\Pages\\Account\\ResetPassword.cshtml",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Areas\\Identity\\Pages\\Account\\ResetPassword.cshtml",
+              "RelativeToolTip": "soft20181_starter\\Areas\\Identity\\Pages\\Account\\ResetPassword.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-26T00:11:20.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Logout.cshtml.cs",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
+              "RelativeDocumentMoniker": "soft20181_starter\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
+              "RelativeToolTip": "soft20181_starter\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-04T12:57:35.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "AboutUs.cshtml",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\AboutUs.cshtml",
+              "RelativeDocumentMoniker": "soft20181_starter\\Pages\\AboutUs.cshtml",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\AboutUs.cshtml",
+              "RelativeToolTip": "soft20181_starter\\Pages\\AboutUs.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABrAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-25T21:24:04.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "soft20181_starter\\Pages\\_ViewStart.cshtml",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\_ViewStart.cshtml",
+              "RelativeToolTip": "soft20181_starter\\Pages\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-04T12:56:20.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "soft20181_starter\\Pages\\_ViewImports.cshtml",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\_ViewImports.cshtml",
+              "RelativeToolTip": "soft20181_starter\\Pages\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-04T12:56:18.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAAOcUAAAAAAAAAAAnwPEUAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-03-25T21:58:58.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "ContactMessages.cshtml.cs",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Admin\\ContactMessages.cshtml.cs",
+              "RelativeDocumentMoniker": "soft20181_starter\\Pages\\Admin\\ContactMessages.cshtml.cs",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Admin\\ContactMessages.cshtml.cs",
+              "RelativeToolTip": "soft20181_starter\\Pages\\Admin\\ContactMessages.cshtml.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAUwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T14:02:40.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Bookings.cshtml.cs",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Admin\\Bookings.cshtml.cs",
+              "RelativeDocumentMoniker": "soft20181_starter\\Pages\\Admin\\Bookings.cshtml.cs",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Admin\\Bookings.cshtml.cs",
+              "RelativeToolTip": "soft20181_starter\\Pages\\Admin\\Bookings.cshtml.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T14:03:18.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "soft20181_starter\\Pages\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "soft20181_starter\\Pages\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-28T02:20:32.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Admin\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "soft20181_starter\\Pages\\Admin\\Index.cshtml.cs",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Admin\\Index.cshtml.cs",
+              "RelativeToolTip": "soft20181_starter\\Pages\\Admin\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T03:11:50.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Reports.cshtml.cs",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Admin\\Reports.cshtml.cs",
+              "RelativeDocumentMoniker": "soft20181_starter\\Pages\\Admin\\Reports.cshtml.cs",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Admin\\Reports.cshtml.cs",
+              "RelativeToolTip": "soft20181_starter\\Pages\\Admin\\Reports.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T03:19:42.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "DeleteUser.cshtml",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Admin\\DeleteUser.cshtml",
+              "RelativeDocumentMoniker": "soft20181_starter\\Pages\\Admin\\DeleteUser.cshtml",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Admin\\DeleteUser.cshtml",
+              "RelativeToolTip": "soft20181_starter\\Pages\\Admin\\DeleteUser.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-28T12:50:30.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "_Layout.cshtml.css",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Shared\\_Layout.cshtml.css",
+              "RelativeDocumentMoniker": "soft20181_starter\\Pages\\Shared\\_Layout.cshtml.css",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Pages\\Shared\\_Layout.cshtml.css",
+              "RelativeToolTip": "soft20181_starter\\Pages\\Shared\\_Layout.cshtml.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-03-29T20:34:13.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "20250329192820_AddIsFeaturedToEvent.cs",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Migrations\\20250329192820_AddIsFeaturedToEvent.cs",
+              "RelativeDocumentMoniker": "soft20181_starter\\Migrations\\20250329192820_AddIsFeaturedToEvent.cs",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Migrations\\20250329192820_AddIsFeaturedToEvent.cs",
+              "RelativeToolTip": "soft20181_starter\\Migrations\\20250329192820_AddIsFeaturedToEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T19:28:20.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "20250329075505_UpdateEventReviewModel.cs",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Migrations\\20250329075505_UpdateEventReviewModel.cs",
+              "RelativeDocumentMoniker": "soft20181_starter\\Migrations\\20250329075505_UpdateEventReviewModel.cs",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Migrations\\20250329075505_UpdateEventReviewModel.cs",
+              "RelativeToolTip": "soft20181_starter\\Migrations\\20250329075505_UpdateEventReviewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T07:55:05.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "20250329074256_AddEventReviewTable.cs",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Migrations\\20250329074256_AddEventReviewTable.cs",
+              "RelativeDocumentMoniker": "soft20181_starter\\Migrations\\20250329074256_AddEventReviewTable.cs",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Migrations\\20250329074256_AddEventReviewTable.cs",
+              "RelativeToolTip": "soft20181_starter\\Migrations\\20250329074256_AddEventReviewTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T07:42:56.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "20250325231738_InitialSetup.cs",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Migrations\\20250325231738_InitialSetup.cs",
+              "RelativeDocumentMoniker": "soft20181_starter\\Migrations\\20250325231738_InitialSetup.cs",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Migrations\\20250325231738_InitialSetup.cs",
+              "RelativeToolTip": "soft20181_starter\\Migrations\\20250325231738_InitialSetup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-25T23:17:38.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "20250329073059_AddFavoriteEventTable.cs",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Migrations\\20250329073059_AddFavoriteEventTable.cs",
+              "RelativeDocumentMoniker": "soft20181_starter\\Migrations\\20250329073059_AddFavoriteEventTable.cs",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Migrations\\20250329073059_AddFavoriteEventTable.cs",
+              "RelativeToolTip": "soft20181_starter\\Migrations\\20250329073059_AddFavoriteEventTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T07:30:59.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "20250328155519_AddUserInfoToBookings.cs",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Migrations\\20250328155519_AddUserInfoToBookings.cs",
+              "RelativeDocumentMoniker": "soft20181_starter\\Migrations\\20250328155519_AddUserInfoToBookings.cs",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Migrations\\20250328155519_AddUserInfoToBookings.cs",
+              "RelativeToolTip": "soft20181_starter\\Migrations\\20250328155519_AddUserInfoToBookings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T15:55:19.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "20250328155150_MakeUserEmailNullable.cs",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Migrations\\20250328155150_MakeUserEmailNullable.cs",
+              "RelativeDocumentMoniker": "soft20181_starter\\Migrations\\20250328155150_MakeUserEmailNullable.cs",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Migrations\\20250328155150_MakeUserEmailNullable.cs",
+              "RelativeToolTip": "soft20181_starter\\Migrations\\20250328155150_MakeUserEmailNullable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T15:51:50.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "20250328154931_AddUserInfoToEventBooking.cs",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Migrations\\20250328154931_AddUserInfoToEventBooking.cs",
+              "RelativeDocumentMoniker": "soft20181_starter\\Migrations\\20250328154931_AddUserInfoToEventBooking.cs",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Migrations\\20250328154931_AddUserInfoToEventBooking.cs",
+              "RelativeToolTip": "soft20181_starter\\Migrations\\20250328154931_AddUserInfoToEventBooking.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T15:49:31.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "20250328154531_AddEventBookingLogic.cs",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Migrations\\20250328154531_AddEventBookingLogic.cs",
+              "RelativeDocumentMoniker": "soft20181_starter\\Migrations\\20250328154531_AddEventBookingLogic.cs",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Migrations\\20250328154531_AddEventBookingLogic.cs",
+              "RelativeToolTip": "soft20181_starter\\Migrations\\20250328154531_AddEventBookingLogic.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T15:45:32.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "20250328153018_AddedattendeelimmitstotheEvnts.cs",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Migrations\\20250328153018_AddedattendeelimmitstotheEvnts.cs",
+              "RelativeDocumentMoniker": "soft20181_starter\\Migrations\\20250328153018_AddedattendeelimmitstotheEvnts.cs",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Migrations\\20250328153018_AddedattendeelimmitstotheEvnts.cs",
+              "RelativeToolTip": "soft20181_starter\\Migrations\\20250328153018_AddedattendeelimmitstotheEvnts.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T15:30:18.317Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "20250328014336_UpdateCOntactModel.cs",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Migrations\\20250328014336_UpdateCOntactModel.cs",
+              "RelativeDocumentMoniker": "soft20181_starter\\Migrations\\20250328014336_UpdateCOntactModel.cs",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Migrations\\20250328014336_UpdateCOntactModel.cs",
+              "RelativeToolTip": "soft20181_starter\\Migrations\\20250328014336_UpdateCOntactModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T01:43:36.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "_ManageNav.cshtml",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Areas\\Identity\\Pages\\Account\\Manage\\_ManageNav.cshtml",
+              "RelativeDocumentMoniker": "soft20181_starter\\Areas\\Identity\\Pages\\Account\\Manage\\_ManageNav.cshtml",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Areas\\Identity\\Pages\\Account\\Manage\\_ManageNav.cshtml",
+              "RelativeToolTip": "soft20181_starter\\Areas\\Identity\\Pages\\Account\\Manage\\_ManageNav.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-26T00:14:15.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Areas\\Identity\\Pages\\Account\\Manage\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "soft20181_starter\\Areas\\Identity\\Pages\\Account\\Manage\\_ViewImports.cshtml",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Areas\\Identity\\Pages\\Account\\Manage\\_ViewImports.cshtml",
+              "RelativeToolTip": "soft20181_starter\\Areas\\Identity\\Pages\\Account\\Manage\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-26T00:17:34.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Areas\\Identity\\Pages\\Account\\Manage\\Index.cshtml",
+              "RelativeDocumentMoniker": "soft20181_starter\\Areas\\Identity\\Pages\\Account\\Manage\\Index.cshtml",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Areas\\Identity\\Pages\\Account\\Manage\\Index.cshtml",
+              "RelativeToolTip": "soft20181_starter\\Areas\\Identity\\Pages\\Account\\Manage\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-26T00:15:53.107Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "ManageNavPages.cs",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Areas\\Identity\\Pages\\Account\\Manage\\ManageNavPages.cs",
+              "RelativeDocumentMoniker": "soft20181_starter\\Areas\\Identity\\Pages\\Account\\Manage\\ManageNavPages.cs",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Areas\\Identity\\Pages\\Account\\Manage\\ManageNavPages.cs",
+              "RelativeToolTip": "soft20181_starter\\Areas\\Identity\\Pages\\Account\\Manage\\ManageNavPages.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-26T00:17:32.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "soft20181_starter\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "RelativeToolTip": "soft20181_starter\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-26T00:15:05.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "20250326000450_Initial.cs",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Migrations\\20250326000450_Initial.cs",
+              "RelativeDocumentMoniker": "soft20181_starter\\Migrations\\20250326000450_Initial.cs",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Migrations\\20250326000450_Initial.cs",
+              "RelativeToolTip": "soft20181_starter\\Migrations\\20250326000450_Initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-26T00:04:50.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Event_Booking_Webiste.csproj",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Event_Booking_Webiste.csproj",
+              "RelativeDocumentMoniker": "soft20181_starter\\Event_Booking_Webiste.csproj",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\Event_Booking_Webiste.csproj",
+              "RelativeToolTip": "soft20181_starter\\Event_Booking_Webiste.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-03-25T22:48:23.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "soft20181_starter\\ScaffoldingReadMe.txt",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "soft20181_starter\\ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-03-25T23:43:37.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\appsettings.json",
+              "RelativeDocumentMoniker": "soft20181_starter\\appsettings.json",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\appsettings.json",
+              "RelativeToolTip": "soft20181_starter\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-03-25T22:58:02.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "feature-events.json",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\json\\feature-events.json",
+              "RelativeDocumentMoniker": "soft20181_starter\\wwwroot\\json\\feature-events.json",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\json\\feature-events.json",
+              "RelativeToolTip": "soft20181_starter\\wwwroot\\json\\feature-events.json",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAkwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-03-25T22:53:46.764Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "events.json",
+              "DocumentMoniker": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\json\\events.json",
+              "RelativeDocumentMoniker": "soft20181_starter\\wwwroot\\json\\events.json",
+              "ToolTip": "D:\\University Files\\Year 2 (NTU)\\TERM 2\\Assignments\\SOFT20181  - Internet Apllication Prog\\Final work CWK2\\Internet_Applcaition_CWK2\\Internet_Applcaition_CWK2\\soft20181_starter\\wwwroot\\json\\events.json",
+              "RelativeToolTip": "soft20181_starter\\wwwroot\\json\\events.json",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAkwFoAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-03-25T22:53:25.382Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

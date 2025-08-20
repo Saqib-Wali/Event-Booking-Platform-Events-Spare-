@@ -1,0 +1,165 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = Event_Booking_Webiste
+build_property.RootNamespace = Event_Booking_Webiste
+build_property.ProjectDir = D:\University Files\Year 2 (NTU)\TERM 2\Assignments\SOFT20181  - Internet Apllication Prog\Final work CWK2\Internet_Applcaition_CWK2\Internet_Applcaition_CWK2\soft20181_starter\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = D:\University Files\Year 2 (NTU)\TERM 2\Assignments\SOFT20181  - Internet Apllication Prog\Final work CWK2\Internet_Applcaition_CWK2\Internet_Applcaition_CWK2\soft20181_starter
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[D:/University Files/Year 2 (NTU)/TERM 2/Assignments/SOFT20181  - Internet Apllication Prog/Final work CWK2/Internet_Applcaition_CWK2/Internet_Applcaition_CWK2/soft20181_starter/Areas/Identity/Pages/Account/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcQWNjb3VudFxMb2dpbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/University Files/Year 2 (NTU)/TERM 2/Assignments/SOFT20181  - Internet Apllication Prog/Final work CWK2/Internet_Applcaition_CWK2/Internet_Applcaition_CWK2/soft20181_starter/Areas/Identity/Pages/Account/Logout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcQWNjb3VudFxMb2dvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/University Files/Year 2 (NTU)/TERM 2/Assignments/SOFT20181  - Internet Apllication Prog/Final work CWK2/Internet_Applcaition_CWK2/Internet_Applcaition_CWK2/soft20181_starter/Areas/Identity/Pages/Account/Manage/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcQWNjb3VudFxNYW5hZ2VcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/University Files/Year 2 (NTU)/TERM 2/Assignments/SOFT20181  - Internet Apllication Prog/Final work CWK2/Internet_Applcaition_CWK2/Internet_Applcaition_CWK2/soft20181_starter/Areas/Identity/Pages/Account/Manage/_ManageNav.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcQWNjb3VudFxNYW5hZ2VcX01hbmFnZU5hdi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/University Files/Year 2 (NTU)/TERM 2/Assignments/SOFT20181  - Internet Apllication Prog/Final work CWK2/Internet_Applcaition_CWK2/Internet_Applcaition_CWK2/soft20181_starter/Areas/Identity/Pages/Account/Manage/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcQWNjb3VudFxNYW5hZ2VcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/University Files/Year 2 (NTU)/TERM 2/Assignments/SOFT20181  - Internet Apllication Prog/Final work CWK2/Internet_Applcaition_CWK2/Internet_Applcaition_CWK2/soft20181_starter/Areas/Identity/Pages/Account/Register.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcQWNjb3VudFxSZWdpc3Rlci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/University Files/Year 2 (NTU)/TERM 2/Assignments/SOFT20181  - Internet Apllication Prog/Final work CWK2/Internet_Applcaition_CWK2/Internet_Applcaition_CWK2/soft20181_starter/Areas/Identity/Pages/Account/ResetPassword.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcQWNjb3VudFxSZXNldFBhc3N3b3JkLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/University Files/Year 2 (NTU)/TERM 2/Assignments/SOFT20181  - Internet Apllication Prog/Final work CWK2/Internet_Applcaition_CWK2/Internet_Applcaition_CWK2/soft20181_starter/Areas/Identity/Pages/Account/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcQWNjb3VudFxfVmlld0ltcG9ydHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/University Files/Year 2 (NTU)/TERM 2/Assignments/SOFT20181  - Internet Apllication Prog/Final work CWK2/Internet_Applcaition_CWK2/Internet_Applcaition_CWK2/soft20181_starter/Areas/Identity/Pages/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcX1ZhbGlkYXRpb25TY3JpcHRzUGFydGlhbC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/University Files/Year 2 (NTU)/TERM 2/Assignments/SOFT20181  - Internet Apllication Prog/Final work CWK2/Internet_Applcaition_CWK2/Internet_Applcaition_CWK2/soft20181_starter/Areas/Identity/Pages/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/University Files/Year 2 (NTU)/TERM 2/Assignments/SOFT20181  - Internet Apllication Prog/Final work CWK2/Internet_Applcaition_CWK2/Internet_Applcaition_CWK2/soft20181_starter/Areas/Identity/Pages/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/University Files/Year 2 (NTU)/TERM 2/Assignments/SOFT20181  - Internet Apllication Prog/Final work CWK2/Internet_Applcaition_CWK2/Internet_Applcaition_CWK2/soft20181_starter/Pages/AboutUs.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWJvdXRVcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/University Files/Year 2 (NTU)/TERM 2/Assignments/SOFT20181  - Internet Apllication Prog/Final work CWK2/Internet_Applcaition_CWK2/Internet_Applcaition_CWK2/soft20181_starter/Pages/Admin/Bookings.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWRtaW5cQm9va2luZ3MuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/University Files/Year 2 (NTU)/TERM 2/Assignments/SOFT20181  - Internet Apllication Prog/Final work CWK2/Internet_Applcaition_CWK2/Internet_Applcaition_CWK2/soft20181_starter/Pages/Admin/ContactMessages.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWRtaW5cQ29udGFjdE1lc3NhZ2VzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/University Files/Year 2 (NTU)/TERM 2/Assignments/SOFT20181  - Internet Apllication Prog/Final work CWK2/Internet_Applcaition_CWK2/Internet_Applcaition_CWK2/soft20181_starter/Pages/Admin/DeleteUser.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWRtaW5cRGVsZXRlVXNlci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/University Files/Year 2 (NTU)/TERM 2/Assignments/SOFT20181  - Internet Apllication Prog/Final work CWK2/Internet_Applcaition_CWK2/Internet_Applcaition_CWK2/soft20181_starter/Pages/Admin/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWRtaW5cSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/University Files/Year 2 (NTU)/TERM 2/Assignments/SOFT20181  - Internet Apllication Prog/Final work CWK2/Internet_Applcaition_CWK2/Internet_Applcaition_CWK2/soft20181_starter/Pages/Admin/ManageEventForm.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWRtaW5cTWFuYWdlRXZlbnRGb3JtLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/University Files/Year 2 (NTU)/TERM 2/Assignments/SOFT20181  - Internet Apllication Prog/Final work CWK2/Internet_Applcaition_CWK2/Internet_Applcaition_CWK2/soft20181_starter/Pages/Admin/ManageEvents.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWRtaW5cTWFuYWdlRXZlbnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/University Files/Year 2 (NTU)/TERM 2/Assignments/SOFT20181  - Internet Apllication Prog/Final work CWK2/Internet_Applcaition_CWK2/Internet_Applcaition_CWK2/soft20181_starter/Pages/Admin/ManageUsers.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWRtaW5cTWFuYWdlVXNlcnMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/University Files/Year 2 (NTU)/TERM 2/Assignments/SOFT20181  - Internet Apllication Prog/Final work CWK2/Internet_Applcaition_CWK2/Internet_Applcaition_CWK2/soft20181_starter/Pages/Admin/Reports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWRtaW5cUmVwb3J0cy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/University Files/Year 2 (NTU)/TERM 2/Assignments/SOFT20181  - Internet Apllication Prog/Final work CWK2/Internet_Applcaition_CWK2/Internet_Applcaition_CWK2/soft20181_starter/Pages/Admin/UserDetails.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWRtaW5cVXNlckRldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/University Files/Year 2 (NTU)/TERM 2/Assignments/SOFT20181  - Internet Apllication Prog/Final work CWK2/Internet_Applcaition_CWK2/Internet_Applcaition_CWK2/soft20181_starter/Pages/Contact.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ29udGFjdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/University Files/Year 2 (NTU)/TERM 2/Assignments/SOFT20181  - Internet Apllication Prog/Final work CWK2/Internet_Applcaition_CWK2/Internet_Applcaition_CWK2/soft20181_starter/Pages/EventDetail.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRXZlbnREZXRhaWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/University Files/Year 2 (NTU)/TERM 2/Assignments/SOFT20181  - Internet Apllication Prog/Final work CWK2/Internet_Applcaition_CWK2/Internet_Applcaition_CWK2/soft20181_starter/Pages/Events.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRXZlbnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/University Files/Year 2 (NTU)/TERM 2/Assignments/SOFT20181  - Internet Apllication Prog/Final work CWK2/Internet_Applcaition_CWK2/Internet_Applcaition_CWK2/soft20181_starter/Pages/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/University Files/Year 2 (NTU)/TERM 2/Assignments/SOFT20181  - Internet Apllication Prog/Final work CWK2/Internet_Applcaition_CWK2/Internet_Applcaition_CWK2/soft20181_starter/Pages/MyAccount.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTXlBY2NvdW50LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/University Files/Year 2 (NTU)/TERM 2/Assignments/SOFT20181  - Internet Apllication Prog/Final work CWK2/Internet_Applcaition_CWK2/Internet_Applcaition_CWK2/soft20181_starter/Pages/MyBookings.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTXlCb29raW5ncy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/University Files/Year 2 (NTU)/TERM 2/Assignments/SOFT20181  - Internet Apllication Prog/Final work CWK2/Internet_Applcaition_CWK2/Internet_Applcaition_CWK2/soft20181_starter/Pages/MyFavorites.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTXlGYXZvcml0ZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/University Files/Year 2 (NTU)/TERM 2/Assignments/SOFT20181  - Internet Apllication Prog/Final work CWK2/Internet_Applcaition_CWK2/Internet_Applcaition_CWK2/soft20181_starter/Pages/Shared/_LoginPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9Mb2dpblBhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/University Files/Year 2 (NTU)/TERM 2/Assignments/SOFT20181  - Internet Apllication Prog/Final work CWK2/Internet_Applcaition_CWK2/Internet_Applcaition_CWK2/soft20181_starter/Pages/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/University Files/Year 2 (NTU)/TERM 2/Assignments/SOFT20181  - Internet Apllication Prog/Final work CWK2/Internet_Applcaition_CWK2/Internet_Applcaition_CWK2/soft20181_starter/Pages/Ticket.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVGlja2V0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/University Files/Year 2 (NTU)/TERM 2/Assignments/SOFT20181  - Internet Apllication Prog/Final work CWK2/Internet_Applcaition_CWK2/Internet_Applcaition_CWK2/soft20181_starter/Pages/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/University Files/Year 2 (NTU)/TERM 2/Assignments/SOFT20181  - Internet Apllication Prog/Final work CWK2/Internet_Applcaition_CWK2/Internet_Applcaition_CWK2/soft20181_starter/Pages/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/University Files/Year 2 (NTU)/TERM 2/Assignments/SOFT20181  - Internet Apllication Prog/Final work CWK2/Internet_Applcaition_CWK2/Internet_Applcaition_CWK2/soft20181_starter/Pages/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-nz34ipbwco

@@ -1,0 +1,161 @@
+﻿@page
+@model soft20181_starter.Pages.Admin.BookingsModel
+@{
+    ViewData["Title"] = "All Bookings";
+}
+
+<section class="admin-section">
+    <h2>All Bookings</h2>
+
+    @if (!string.IsNullOrEmpty(Model.FeedbackMessage))
+    {
+        <div class="alert-success">@Model.FeedbackMessage</div>
+    }
+
+    @if (Model.Bookings.Any())
+    {
+        <div class="table-card">
+            <table id="bookingsTable">
+                <thead>
+                    <tr>
+                        <th>Event</th>
+                        <th>User</th>
+                        <th>Email</th>
+                        <th>Date Booked</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var booking in Model.Bookings)
+                    {
+                        <tr>
+                            <td class="truncate" title="@booking.Event?.Name">@booking.Event?.Name</td>
+                            <td>@booking.UserName</td>
+                            <td><a href="mailto:@booking.UserEmail">@booking.UserEmail</a></td>
+                            <td>@booking.BookingDate.ToLocalTime().ToString("dd/MM/yyyy HH:mm")</td>
+                            <td class="text-center">
+                                <form method="post" asp-page-handler="Delete" asp-route-id="@booking.Id"
+                                      onsubmit="return confirm('Delete this booking?');">
+                                    <button type="submit" class="btn-delete" title="Delete">Delete</button>
+                                </form>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+    else
+    {
+        <p class="no-data">No bookings found.</p>
+    }
+</section>
+
+<style>
+    /* Container & Spacing */
+    .admin-section {
+        width: 100%;
+        max-width: 1200px;
+        margin: 8rem auto 2rem;
+        padding: 2rem 1rem;
+    }
+
+        .admin-section h2 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: #222;
+        }
+
+    /* Success Alert */
+    .alert-success {
+        background: #e6ffed;
+        border-left: 4px solid #28a745;
+        color: #155724;
+        padding: 0.75rem 1rem;
+        border-radius: 4px;
+        margin-bottom: 1.5rem;
+        max-width: 600px;
+    }
+
+    /* Table Card */
+    .table-card {
+        background: #fff;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        overflow-x: auto;
+    }
+
+    #bookingsTable {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+        #bookingsTable th, #bookingsTable td {
+            padding: 1rem 1.25rem;
+            border-bottom: 1px solid #e2e2e2;
+            text-align: left;
+        }
+
+        #bookingsTable thead th {
+            background: #f9f9f9;
+            font-weight: 600;
+            border-bottom: 2px solid #dcdcdc;
+            position: sticky;
+            top: 0;
+            z-index: 1;
+        }
+
+        #bookingsTable tbody tr:nth-child(odd) {
+            background: #fcfcfc;
+        }
+
+        #bookingsTable tbody tr:hover {
+            background: #f1faff;
+        }
+
+        #bookingsTable td.text-center {
+            text-align: center;
+        }
+
+        /* Links */
+        #bookingsTable a {
+            color: #007bff;
+            text-decoration: none;
+        }
+
+            #bookingsTable a:hover {
+                text-decoration: underline;
+            }
+
+    /* Truncate */
+    .truncate {
+        max-width: 350px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+    /* Delete Button */
+    .btn-delete {
+        background: #e74c3c;
+        color: #fff;
+        border: none;
+        padding: 0.5rem 0.75rem;
+        border-radius: 4px;
+        font-size: 0.9rem;
+        cursor: pointer;
+        transition: background 0.2s;
+    }
+
+        .btn-delete:hover {
+            background: #c0392b;
+        }
+
+    /* No Data */
+    .no-data {
+        text-align: center;
+        color: #666;
+        margin-top: 2rem;
+        font-size: 1.1rem;
+    }
+</style>

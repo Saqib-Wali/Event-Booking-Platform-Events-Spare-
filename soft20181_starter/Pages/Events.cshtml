@@ -1,0 +1,122 @@
+﻿@page
+@model soft20181_starter.Pages.EventsModel
+@{
+    ViewData["Title"] = "All Events";
+}
+
+<section class="event-landing">
+    <h2>All Events</h2>
+</section>
+
+<section class="event-content">
+    <!-- Filter Bar -->
+    <div class="filter-bar">
+        <div class="filter-item">
+            <label for="category">Category:</label>
+            <select id="category" onchange="filterEvents()">
+                <option value="">Select Category</option>
+                <option>Festivals</option>
+                <option>Music</option>
+                <option>Conferences</option>
+                <option>Art</option>
+                <option>Health & Wellness</option>
+                <option>Theatre & Drama</option>
+            </select>
+        </div>
+        <div class="filter-item">
+            <label for="city">City:</label>
+            <select id="city" onchange="filterEvents()">
+                <option value="">Select City</option>
+                <option>London</option>
+                <option>Birmingham</option>
+                <option>Leicester</option>
+                <option>Nottingham</option>
+            </select>
+        </div>
+        <div class="filter-item search-bar">
+            <label for="search">Search:</label>
+            <input type="text" id="search" placeholder="Search events..." oninput="filterEvents()" />
+        </div>
+    </div>
+
+    <!-- Events Grid -->
+    <div class="events-grid" id="eventsGrid">
+        @foreach (var ev in Model.Events)
+        {
+            <div class="event-crds"
+                 data-category="@ev.Category"
+                 data-city="@ev.City"
+                 data-name="@ev.Name">
+                <div class="event-crds-img">
+                    <img src="@ev.Image" alt="@ev.Name" />
+                </div>
+                <div class="event-crd-info">
+                    <h2>@ev.Name</h2>
+                    <p class="price"><strong>Price:</strong> @ev.Price</p>
+                    <p><strong>Date & Time:</strong> @ev.DateTime</p>
+                    <p><strong>Location:</strong> @ev.Location</p>
+                    <p><strong>Category:</strong> @ev.Category</p>
+                </div>
+                <a href="/EventDetail?id=@ev.Id" class="event-crd-button">Learn More</a>
+            </div>
+        }
+    </div>
+</section>
+
+<!-- Customization Panel -->
+<div class="customization-icon">
+    <img src="../Icons/customisation.png" alt="Settings Icon" id="customize-icon" />
+</div>
+
+<div class="customization-panel" id="customization-panel">
+    <div class="customization-header">
+        <h3>Customize Settings</h3>
+    </div>
+    <div class="customization-content">
+        <div class="customization-option">
+            <button id="increase-font">
+                <img src="../Icons/plus-solid.svg" alt="Increase Font" />
+                Increase Font
+            </button>
+            <button id="decrease-font">
+                <img src="../Icons/minus-solid.svg" alt="Decrease Font" />
+                Decrease Font
+            </button>
+        </div>
+        <div class="customization-option">
+            <button id="dark-mode">
+                <img src="../Icons/night-mode.png" alt="Dark Mode" />
+                Dark Mode
+            </button>
+            <button id="light-mode">
+                <img src="../Icons/sun.png" alt="Light Mode" />
+                Light Mode
+            </button>
+        </div>
+        <div class="customization-option">
+            <button id="reset-preferences">
+                <img src="../Icons/reset.png" alt="Reset Preferences" />
+                Reset Preferences
+            </button>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        function filterEvents() {
+            const category = document.getElementById("category").value.toLowerCase();
+            const city = document.getElementById("city").value.toLowerCase();
+            const search = document.getElementById("search").value.toLowerCase();
+            const events = document.querySelectorAll(".event-crds");
+
+            events.forEach(event => {
+                const matchCategory = !category || event.dataset.category.toLowerCase() === category;
+                const matchCity = !city || event.dataset.city.toLowerCase() === city;
+                const matchSearch = !search || event.dataset.name.toLowerCase().includes(search);
+
+                event.style.display = (matchCategory && matchCity && matchSearch) ? "block" : "none";
+            });
+        }
+    </script>
+}

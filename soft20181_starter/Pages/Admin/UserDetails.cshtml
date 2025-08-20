@@ -1,0 +1,241 @@
+﻿@page "{id}"
+@model soft20181_starter.Pages.Admin.UserDetailsModel
+@{
+    ViewData["Title"] = "User Details";
+}
+
+<section class="admin-section">
+    <div class="admin-header">
+        <h2>@ViewData["Title"]</h2>
+        <p class="subtitle">View and update user information, roles, and password.</p>
+    </div>
+
+    @if (Model.CurrentUser == null)
+    {
+        <p class="no-data">User not found.</p>
+    }
+    else
+    {
+        <div class="detail-card">
+            <div class="detail-grid">
+                <div><strong>User ID:</strong></div>
+                <div class="truncate" title="@Model.CurrentUser.Id">@Model.CurrentUser.Id</div>
+
+                <div><strong>First Name:</strong></div>
+                <div>@Model.CurrentUser.FirstName</div>
+
+                <div><strong>Last Name:</strong></div>
+                <div>@Model.CurrentUser.LastName</div>
+
+                <div><strong>Email:</strong></div>
+                <div><a href="mailto:@Model.CurrentUser.Email" class="link">@Model.CurrentUser.Email</a></div>
+
+                <div><strong>Roles:</strong></div>
+                <div>
+                    @if (Model.UserRoles?.Any() == true)
+                    {
+                        <div class="badges-row">
+                            @foreach (var role in Model.UserRoles)
+                            {
+                                <span class="badge-sm">@role</span>
+                            }
+                        </div>
+                    }
+                    else
+                    {
+                        <span class="text-muted">No roles assigned</span>
+                    }
+                </div>
+            </div>
+
+            <hr />
+            <form method="post" asp-page-handler="UpdateRoles" asp-route-id="@Model.CurrentUser.Id">
+                <h3>Assign / Remove Roles</h3>
+                <div class="roles-grid">
+                    @foreach (var role in Model.AllRoles)
+                    {
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="selectedRoles" value="@role"
+                            @(Model.UserRoles.Contains(role) ? "checked" : "") />
+                            <span>@role</span>
+                        </label>
+                    }
+                </div>
+                <button type="submit" class="btn-primary">Update Roles</button>
+            </form>
+
+            <hr />
+            <form method="post" asp-page-handler="ResetPassword" asp-route-id="@Model.CurrentUser.Id">
+                <h3>Reset Password</h3>
+                <div class="field-group">
+                    <label for="NewPassword">New Password</label>
+                    <input type="password" id="NewPassword" asp-for="NewPassword" class="input-field" placeholder="Enter new password" />
+                </div>
+                <button type="submit" class="btn-delete">Reset Password</button>
+            </form>
+        </div>
+    }
+</section>
+
+<style>
+    .admin-section {
+        width: 90%;
+        max-width: 850px;
+        margin: 8.5rem auto;
+        padding: 0 1.5rem;
+    }
+
+    .admin-header {
+        text-align: center;
+        margin-bottom: 2rem;
+    }
+
+        .admin-header h2 {
+            font-size: 2.25rem;
+            color: #222;
+            margin: 0;
+            position: relative;
+            display: inline-block;
+            padding-bottom: 0.3rem;
+        }
+
+            .admin-header h2::after {
+                content: '';
+                width: 40px;
+                height: 3px;
+                background: #17a2b8;
+                display: block;
+                margin: 0.5rem auto 0;
+                border-radius: 2px;
+            }
+
+    .subtitle {
+        color: #666;
+        font-size: 1rem;
+        margin-top: 0.5rem;
+    }
+
+    .no-data {
+        text-align: center;
+        color: #666;
+        font-size: 1.1rem;
+    }
+
+    .detail-card {
+        background: #fff;
+        border-radius: 8px;
+        box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+        padding: 2rem;
+    }
+
+    .detail-grid {
+        display: grid;
+        grid-template-columns: max-content 1fr;
+        row-gap: 1rem;
+        column-gap: 1.5rem;
+        align-items: center;
+    }
+
+    .truncate {
+        max-width: 100%;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    .link {
+        color: #17a2b8;
+        text-decoration: none;
+    }
+
+        .link:hover {
+            text-decoration: underline;
+        }
+
+    hr {
+        margin: 2rem 0;
+        border: none;
+        border-top: 1px solid #e2e2e2;
+    }
+
+    h3 {
+        font-size: 1.25rem;
+        color: #222;
+        margin-bottom: 1rem;
+    }
+
+    .roles-grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+
+    .checkbox-label {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        font-size: 0.95rem;
+    }
+
+        .checkbox-label input {
+            transform: scale(1.2);
+        }
+
+    .field-group {
+        margin: 1rem 0;
+    }
+
+        .field-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+            color: #333;
+        }
+
+    .input-field {
+        width: 100%;
+        padding: 0.6rem;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        font-size: 1rem;
+    }
+
+    .badge-sm {
+        background: #17a2b8;
+        color: #fff;
+        padding: 0.25rem 0.5rem;
+        border-radius: 4px;
+        font-size: 0.85rem;
+    }
+
+    .btn-primary,
+    .btn-delete {
+        padding: 0.6rem 1.2rem;
+        border: none;
+        border-radius: 4px;
+        font-size: 0.95rem;
+        cursor: pointer;
+        transition: background 0.2s;
+        color: #fff;
+        margin-top: 1rem;
+        margin-right: 1rem;
+    }
+
+    .btn-primary {
+        background: #17a2b8;
+    }
+
+        .btn-primary:hover {
+            background: #138496;
+        }
+
+    .btn-delete {
+        background: #dc3545;
+    }
+
+        .btn-delete:hover {
+            background: #c82333;
+        }
+
+
+</style>

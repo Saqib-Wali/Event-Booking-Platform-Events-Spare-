@@ -1,0 +1,40 @@
+﻿@page "{id:int}"
+@model soft20181_starter.Pages.TicketModel
+@{
+    ViewData["Title"] = "Your Ticket";
+    var booking = Model.Booking;
+}
+
+@if (booking == null)
+{
+    <h2 style="text-align:center; margin-top: 50px;">Ticket not found or access denied.</h2>
+}
+else
+{
+    <section class="ticket-container">
+        <div class="ticket">
+            <h1>🎫 Event Ticket</h1>
+            <hr />
+            <p><strong>Event:</strong> @booking.Event.Name</p>
+            <p><strong>Date & Time:</strong> @booking.Event.DateTime</p>
+            <p><strong>Location:</strong> @booking.Event.Location</p>
+            <p><strong>Category:</strong> @booking.Event.Category</p>
+            <hr />
+            <p><strong>Booked By:</strong> @booking.UserName</p>
+            <p><strong>Email:</strong> @booking.UserEmail</p>
+            <p><strong>Booked On:</strong> @booking.BookingDate.ToLocalTime().ToString("f")</p>
+
+            @if (!string.IsNullOrEmpty(Model.QrCodeBase64))
+            {
+                <div class="qr-code">
+                    <img src="data:image/png;base64,@Model.QrCodeBase64" alt="QR Code" />
+                    <p style="text-align:center; margin-top:5px; font-size:0.9rem;">Scan at event entry</p>
+                </div>
+            }
+
+            <hr />
+            <button onclick="window.print()" class="print-btn">🖨️ Print Ticket</button>
+        </div>
+    </section>
+}
+

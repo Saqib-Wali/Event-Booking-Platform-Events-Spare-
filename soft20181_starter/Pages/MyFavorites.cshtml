@@ -1,0 +1,68 @@
+﻿@page
+@model soft20181_starter.Pages.MyFavoritesModel
+@{
+    ViewData["Title"] = "My Favorites";
+}
+
+<section class="bookings-section">
+    <h2>My Favorite Events</h2>
+
+    @if (!Model.Favorites.Any())
+    {
+        <p class="no-bookings">You haven't added any favorites yet.</p>
+    }
+    else
+    {
+        <div class="bookings-grid">
+            @foreach (var fav in Model.Favorites)
+            {
+                <div class="booking-card">
+                    <h3>@fav.Event.Name</h3>
+                    <p><strong>Date & Time:</strong> @fav.Event.DateTime</p>
+                    <p><strong>Location:</strong> @fav.Event.Location</p>
+                    <form method="post" asp-page-handler="Remove">
+                        <input type="hidden" name="id" value="@fav.Event.Id" />
+                        <button type="submit" class="btn-cancel">Remove</button>
+                    </form>
+                </div>
+            }
+        </div>
+    }
+</section>
+
+<style>
+    .bookings-section {
+        max-width: 960px;
+        margin: 120px auto;
+        padding: 20px;
+    }
+
+    .bookings-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 20px;
+    }
+
+    .booking-card {
+        border: 1px solid #ddd;
+        border-radius: 10px;
+        background-color: #fff;
+        padding: 20px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.05);
+    }
+
+    .btn-cancel {
+        background-color: #dc3545;
+        color: white;
+        padding: 8px 16px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        font-size: 0.9rem;
+        margin-top: 10px;
+    }
+
+        .btn-cancel:hover {
+            background-color: #c82333;
+        }
+</style>

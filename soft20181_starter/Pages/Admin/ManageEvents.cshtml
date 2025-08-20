@@ -1,0 +1,65 @@
+﻿@page
+@model soft20181_starter.Pages.Admin.ManageEventsModel
+@{
+    ViewData["Title"] = "Manage Events";
+}
+
+<section class="admin-events-container">
+    <div class="header-row">
+        <h2>Manage Events</h2>
+        <a class="add-button" asp-page="ManageEventForm">+ Add New Event</a>
+    </div>
+
+    <div class="table-wrapper">
+        <table class="event-table">
+            <thead>
+                <tr>
+                    <th>Image & Info</th>
+                    <th>Date</th>
+                    <th>City</th>
+                    <th>Category</th>
+                    <th>Featured</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var ev in Model.Events)
+                {
+                    <tr>
+                        <td>
+                            <div class="event-info">
+                                <img src="@ev.Image" alt="Event Image" class="event-thumbnail" />
+                                <div class="event-text">
+                                    <div class="event-name">@ev.Name</div>
+                                    <div class="event-meta">ID: @ev.Id</div>
+                                </div>
+                            </div>
+                        </td>
+                        <td>@ev.DateTime:dd MMM yyyy</td>
+                        <td>@ev.City</td>
+                        <td>@ev.Category</td>
+                        <td>
+                            @if (ev.IsFeatured)
+                            {
+                                <span class="badge">Featured</span>
+                            }
+                        </td>
+                        <td>
+                            <div class="action-buttons">
+                                <a asp-page="ManageEventForm" asp-route-id="@ev.Id" class="action-btn edit">Edit</a>
+                                <form method="post" asp-page-handler="Delete" asp-route-id="@ev.Id" class="inline-form">
+                                    <button type="submit" class="action-btn delete" onclick="return confirm('Delete this event?')">Delete</button>
+                                </form>
+                                <form method="post" asp-page-handler="ToggleFeatured" asp-route-id="@ev.Id" class="inline-form">
+                                    <button type="submit" class="action-btn feature">
+                                        @(ev.IsFeatured ? "Unfeature" : "Feature")
+                                    </button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</section>

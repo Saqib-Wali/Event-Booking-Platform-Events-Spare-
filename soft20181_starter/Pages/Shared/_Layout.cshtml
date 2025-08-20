@@ -1,0 +1,133 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Events Sphere</title>
+    <meta name="description" content="This is an Event Booking Website developed by Muhammad Saqib Wali" />
+
+    @* Section for CSS Start *@
+    <link rel="stylesheet" href="~/css/style.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    @* <link rel="stylesheet" href="~/soft20181_starter.styles.css" asp-append-version="true" /> *@
+    <link rel="icon" href="~/images/favicon/favicon.ico" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+    @* Section for CSS End *@
+</head>
+
+<body>
+    @* Header Section Start *@
+    <header>
+        <div class="header-content">
+            <div class="nav-img">
+                <a asp-page="/Index">
+                    <img src="~/images/Home-images/Web-logo.png" alt="Event Logo" />
+                </a>
+            </div>
+
+            <div class="hamburger">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+
+            <!-- Navigation Menu -->
+            <nav class="nav-bar">
+                <ul>
+                    <li><a asp-page="/Index" >Home</a></li>
+                    <li><a asp-page="/Events">Events</a></li>
+                    <li><a asp-page="/AboutUs">About Us</a></li>
+                    <li><a asp-page="/Contact">Contact Us</a></li>
+                    @if ((User.IsInRole("Admin") || User.IsInRole("Manager")))
+                    {
+                        <li><a asp-page="/Admin/Index">Admin Panel</a></li>
+                    }
+                    @if (User.Identity.IsAuthenticated)
+                    {
+                        <li class="nav-item icon-link">
+                            <a asp-page="/MyBookings" class="icon-flex">
+                                <img src="~/images/booking.png" alt="My Bookings" />
+                                <span>My Bookings</span>
+                            </a>
+                        </li>
+                        <li class="nav-item icon-link">
+                            <a asp-page="/MyFavorites" class="icon-flex">
+                                <img src="~/images/bookmark.png" alt="Favorites" />
+                                <span>My Favorites</span>
+                            </a>
+                        </li>
+
+                    }
+                    <partial name="_LoginPartial" />
+
+                </ul>
+                
+            </nav>
+        </div>
+    </header>
+    @* Header Section End *@
+
+    <main>
+        @RenderBody()
+    </main>
+
+    @* Footer Section Start *@
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="col-1">
+                <h3>Company</h3>
+                <ul>
+                    <li><a asp-page="/Index">Home</a></li>
+                    <li><a asp-page="/AboutUs">About Us</a></li>
+                    <li><a asp-page="/Contact">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="col-2">
+                <h3>Features</h3>
+                <ul>
+                    <li><a asp-page="/Index" fragment="fea-event">Featured Events</a></li>
+                    <li><a asp-page="/Events">Events</a></li>
+                    <li><a asp-page="/Events">Explore Events</a></li>
+                </ul>
+            </div>
+            <div class="col-3">
+                <h3>Help</h3>
+                <ul>
+                    <li><a asp-page="/Index" fragment="faq">FAQs</a></li>
+                    <li><a asp-page="/Contact">Support</a></li>
+                    <li><a asp-page="/Events">Book Event</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="copyrights">
+            <p>&copy; 2024, Inc. All Rights Reserved.</p>
+        </div>
+
+        <div class="social-icons">
+            <a href="https://www.facebook.com/NottinghamTrentUniversity" target="_blank">
+                <img src="https://img.icons8.com/fluent/30/ffffff/facebook-new.png" alt="Facebook" />
+            </a>
+            <a href="https://www.linkedin.com/in/muhammad-saqib-wali/" target="_blank">
+                <img src="https://img.icons8.com/fluent/30/ffffff/linkedin.png" alt="LinkedIn" />
+            </a>
+            <a href="https://x.com/nottmtrentuni" target="_blank">
+                <img src="https://img.icons8.com/fluent/30/ffffff/twitter.png" alt="Twitter" />
+            </a>
+        </div>
+    </footer>
+    @* Footer Section End *@
+
+    @* Site-wide JavaScript Start *@
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+    <script src="~/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"></script>
+
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/javascript.js" asp-append-version="true"></script>
+    @* Site-wide JavaScript End *@
+
+    @* Per-page Scripts (optional) *@
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
